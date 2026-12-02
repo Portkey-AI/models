@@ -412,6 +412,30 @@
       "supported": ["tools"]
     }
   },
+  "gemini-4-carbon": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 32768
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    }
+  },
+  "gemini-4-neon": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    }
+  },
   "gemini-4-hydrogen": {
     "params": [
       {
@@ -477,6 +501,18 @@
       {
         "key": "max_tokens",
         "maxValue": 512000
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    }
+  },
+  "minimax-m3.1-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 524288
       }
     ],
     "type": {
@@ -746,6 +782,30 @@
     "type": {
       "primary": "chat",
       "supported": ["tools"]
+    }
+  },
+  "gpt-6.2-astra": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 128000
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": []
+    }
+  },
+  "gpt-6.2-sol": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 128000
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": []
     }
   },
   "qwen3-32B": {
