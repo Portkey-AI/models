@@ -1,0 +1,122 @@
+{
+  "name": "openrelay",
+  "description": "OpenRelay serves Kimi K3.1 Pro, DeepSeek V4.1 Flash, GLM-5.3-Flash, Gemma 4 31B, DeepSeek-OCR-2 and BGE-M3 through an OpenAI-compatible API at https://inference.openrelay.inc/v1.",
+  "default": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "defaultValue": 4096,
+        "minValue": 1,
+        "maxValue": 32768
+      },
+      {
+        "key": "temperature",
+        "defaultValue": 1,
+        "minValue": 0,
+        "maxValue": 2
+      },
+      {
+        "key": "top_p",
+        "defaultValue": 1,
+        "minValue": 0,
+        "maxValue": 1
+      },
+      {
+        "key": "frequency_penalty",
+        "defaultValue": 0,
+        "minValue": -2,
+        "maxValue": 2
+      },
+      {
+        "key": "presence_penalty",
+        "defaultValue": 0,
+        "minValue": -2,
+        "maxValue": 2
+      },
+      {
+        "key": "stop",
+        "defaultValue": null,
+        "type": "array-of-strings",
+        "skipValues": [null, []]
+      },
+      {
+        "key": "stream",
+        "defaultValue": true,
+        "type": "boolean"
+      }
+    ],
+    "messages": {
+      "options": ["system", "user", "assistant"]
+    },
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    }
+  },
+  "openrelay/kimi-k3.1-pro": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 262144
+      }
+    ],
+    "removeParams": ["frequency_penalty", "presence_penalty"]
+  },
+  "openrelay/deepseek-v4.1-flash": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 384000
+      }
+    ]
+  },
+  "openrelay/glm-5.3-flash": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 131072
+      }
+    ]
+  },
+  "openrelay/gemma-4-31b": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 32768
+      }
+    ]
+  },
+  "openrelay/deepseek-ocr-2": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 8192
+      }
+    ]
+  },
+  "openrelay/bge-m3": {
+    "type": {
+      "primary": "embedding"
+    }
+  }
+}
