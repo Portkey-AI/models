@@ -276,6 +276,43 @@
     "type": { "primary": "chat", "supported": ["image", "tools"] },
     "removeParams": ["top_p", "temperature", "top_k"]
   },
+  "anthropic.claude-mythos-5": {
+    "params": [
+      { "key": "max_tokens", "maxValue": 128000 },
+      {
+        "key": "thinking",
+        "properties": {
+          "type": { "type": "string", "enum": ["adaptive"] },
+          "display": { "type": "string", "enum": ["omitted", "summarized"] }
+        },
+        "defaultValue": { "type": "adaptive" },
+        "skipValues": [null]
+      },
+      {
+        "key": "output_config",
+        "properties": {
+          "effort": { "type": "string", "enum": ["low", "medium", "high", "xhigh", "max"] }
+        },
+        "defaultValue": { "effort": "high" },
+        "skipValues": [null]
+      },
+      {
+        "key": "tool_choice",
+        "type": "non-view-manage-data",
+        "defaultValue": null,
+        "options": [
+          { "value": "none", "name": "None" },
+          { "value": "auto", "name": "Auto" },
+          { "value": "required", "name": "Required" },
+          { "value": "custom", "name": "Custom", "schema": { "type": "json" } }
+        ],
+        "skipValues": [null, []],
+        "rule": { "default": { "condition": "tools", "then": "auto", "else": null } }
+      }
+    ],
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "removeParams": ["top_p", "temperature", "top_k"]
+  },
   "anthropic.claude-fable-5-2": {
     "params": [
       { "key": "max_tokens", "maxValue": 128000 },
@@ -560,6 +597,26 @@
     "type": { "primary": "chat", "supported": ["tools", "image"] }
   },
   "openai.gpt-6-luna": {
+    "removeParams": ["temperature", "top_p", "n", "presence_penalty", "frequency_penalty", "logit_bias", "max_tokens"],
+    "params": [{ "key": "max_completion_tokens", "defaultValue": 20000, "minValue": 1, "maxValue": 128000 }],
+    "type": { "primary": "chat", "supported": ["tools", "image"] }
+  },
+  "openai.gpt-6.2-astra": {
+    "removeParams": ["temperature", "top_p", "n", "presence_penalty", "frequency_penalty", "logit_bias", "max_tokens"],
+    "params": [{ "key": "max_completion_tokens", "defaultValue": 20000, "minValue": 1, "maxValue": 128000 }],
+    "type": { "primary": "chat", "supported": ["tools", "image"] }
+  },
+  "openai.gpt-6.2-sol": {
+    "removeParams": ["temperature", "top_p", "n", "presence_penalty", "frequency_penalty", "logit_bias", "max_tokens"],
+    "params": [{ "key": "max_completion_tokens", "defaultValue": 20000, "minValue": 1, "maxValue": 128000 }],
+    "type": { "primary": "chat", "supported": ["tools", "image"] }
+  },
+  "openai.gpt-daybreak-blue-6-luna": {
+    "removeParams": ["temperature", "top_p", "n", "presence_penalty", "frequency_penalty", "logit_bias", "max_tokens"],
+    "params": [{ "key": "max_completion_tokens", "defaultValue": 20000, "minValue": 1, "maxValue": 128000 }],
+    "type": { "primary": "chat", "supported": ["tools", "image"] }
+  },
+  "openai.gpt-daybreak-blue-6-sol": {
     "removeParams": ["temperature", "top_p", "n", "presence_penalty", "frequency_penalty", "logit_bias", "max_tokens"],
     "params": [{ "key": "max_completion_tokens", "defaultValue": 20000, "minValue": 1, "maxValue": 128000 }],
     "type": { "primary": "chat", "supported": ["tools", "image"] }
