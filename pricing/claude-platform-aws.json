@@ -206,7 +206,7 @@
           "price": 0.00025
         },
         "cache_read_input_token": {
-          "price": 0.00002
+          "price": 1e-5
         },
         "additional_units": {
           "cache_write_1h": {
@@ -318,6 +318,99 @@
     }
   },
   "claude-fable-5-2": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0008
+        },
+        "response_token": {
+          "price": 0.004
+        },
+        "cache_write_input_token": {
+          "price": 0.001
+        },
+        "cache_read_input_token": {
+          "price": 0.00002
+        },
+        "additional_units": {
+          "cache_write_1h": {
+            "price": 0.0016
+          }
+        }
+      },
+      "batch_config": {
+        "request_token": {
+          "price": 0.0004
+        },
+        "response_token": {
+          "price": 0.002
+        }
+      }
+    }
+  },
+  "claude-mythos-5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.001
+        },
+        "response_token": {
+          "price": 0.005
+        },
+        "cache_write_input_token": {
+          "price": 0.00125
+        },
+        "cache_read_input_token": {
+          "price": 0.0001
+        },
+        "additional_units": {
+          "cache_write_1h": {
+            "price": 0.002
+          }
+        }
+      },
+      "batch_config": {
+        "request_token": {
+          "price": 0.0005
+        },
+        "response_token": {
+          "price": 0.0025
+        }
+      }
+    }
+  },
+  "claude-mythos-5-1": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.001
+        },
+        "response_token": {
+          "price": 0.005
+        },
+        "cache_write_input_token": {
+          "price": 0.00125
+        },
+        "cache_read_input_token": {
+          "price": 0.000025
+        },
+        "additional_units": {
+          "cache_write_1h": {
+            "price": 0.002
+          }
+        }
+      },
+      "batch_config": {
+        "request_token": {
+          "price": 0.0005
+        },
+        "response_token": {
+          "price": 0.0025
+        }
+      }
+    }
+  },
+  "claude-mythos-5-2": {
     "pricing_config": {
       "pay_as_you_go": {
         "request_token": {
@@ -663,6 +756,17 @@
                       },
                       "response_token": {
                         "price": 0.000025
+                      },
+                      "cache_write_input_token": {
+                        "price": 0.00000625
+                      },
+                      "cache_read_input_token": {
+                        "price": 5e-7
+                      },
+                      "additional_units": {
+                        "cache_write_1h": {
+                          "price": 0.00001
+                        }
                       }
                     }
                   }
@@ -675,6 +779,17 @@
                       },
                       "response_token": {
                         "price": 0.000125
+                      },
+                      "cache_write_input_token": {
+                        "price": 0.00003125
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.0000025
+                      },
+                      "additional_units": {
+                        "cache_write_1h": {
+                          "price": 0.00005
+                        }
                       }
                     }
                   }
