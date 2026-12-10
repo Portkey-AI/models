@@ -910,10 +910,10 @@
     "pricing_config": {
       "pay_as_you_go": {
         "request_token": {
-          "price": 0.000125
+          "price": 7.5e-5
         },
         "response_token": {
-          "price": 0.001
+          "price": 0.000375
         },
         "additional_units": {
           "web_search": {
@@ -924,15 +924,15 @@
           }
         },
         "cache_read_input_token": {
-          "price": 0.0000125
+          "price": 7.5e-6
         }
       },
       "batch_config": {
         "request_token": {
-          "price": 0.0000625
+          "price": 3.75e-5
         },
         "response_token": {
-          "price": 0.0005
+          "price": 0.0001875
         }
       }
     }
@@ -941,10 +941,10 @@
     "pricing_config": {
       "pay_as_you_go": {
         "request_token": {
-          "price": 0.00025
+          "price": 7.5e-5
         },
         "response_token": {
-          "price": 0.0015
+          "price": 0.000375
         },
         "additional_units": {
           "web_search": {
@@ -955,15 +955,15 @@
           }
         },
         "cache_read_input_token": {
-          "price": 0.000025
+          "price": 7.5e-6
         }
       },
       "batch_config": {
         "request_token": {
-          "price": 0.000125
+          "price": 3.75e-5
         },
         "response_token": {
-          "price": 0.00075
+          "price": 0.0001875
         }
       }
     }
@@ -1461,7 +1461,13 @@
           },
           "search": {
             "price": 3.5
+          },
+          "maps": {
+            "price": 2.5
           }
+        },
+        "cache_read_input_token": {
+          "price": 1e-6
         }
       },
       "batch_config": {
@@ -1470,6 +1476,9 @@
         },
         "response_token": {
           "price": 0.00002
+        },
+        "cache_read_input_token": {
+          "price": 1e-6
         }
       }
     }
@@ -1660,9 +1669,6 @@
           "image_token": {
             "price": 0.012
           },
-          "input_image": {
-            "price": 0.0011
-          },
           "search": {
             "price": 1.4
           }
@@ -1694,9 +1700,6 @@
           "image_token": {
             "price": 0.012
           },
-          "input_image": {
-            "price": 0.0011
-          },
           "search": {
             "price": 1.4
           }
@@ -1724,7 +1727,7 @@
       },
       "batch_config": {
         "request_token": {
-          "price": 0.000012
+          "price": 7.5e-6
         },
         "response_token": {
           "price": 0
@@ -1753,6 +1756,9 @@
           },
           "search": {
             "price": 3.5
+          },
+          "maps": {
+            "price": 2.5
           }
         }
       },
@@ -1762,6 +1768,9 @@
         },
         "response_token": {
           "price": 0.00002
+        },
+        "cache_read_input_token": {
+          "price": 1e-6
         }
       }
     }
@@ -1787,6 +1796,9 @@
           },
           "search": {
             "price": 3.5
+          },
+          "maps": {
+            "price": 2.5
           }
         }
       },
@@ -1796,6 +1808,9 @@
         },
         "response_token": {
           "price": 0.00002
+        },
+        "cache_read_input_token": {
+          "price": 1e-6
         }
       }
     }
@@ -2152,6 +2167,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -2161,6 +2179,9 @@
         },
         "response_token": {
           "price": 0.00015
+        },
+        "cache_read_input_token": {
+          "price": 5e-6
         }
       }
     }
@@ -2186,6 +2207,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -2195,6 +2219,9 @@
         },
         "response_token": {
           "price": 0.00015
+        },
+        "cache_read_input_token": {
+          "price": 5e-6
         }
       }
     }
@@ -2233,6 +2260,40 @@
       }
     }
   },
+  "gemini-omni-1.2-flash-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00015
+        },
+        "response_token": {
+          "price": 0.0009
+        },
+        "additional_units": {
+          "output_video_token": {
+            "price": 0.0012
+          }
+        }
+      }
+    }
+  },
+  "gemini-omni-1.2-flash-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00015
+        },
+        "response_token": {
+          "price": 0.0009
+        },
+        "additional_units": {
+          "output_video_token": {
+            "price": 0.0012
+          }
+        }
+      }
+    }
+  },
   "gemini-3.1-pro-preview-lte-200k": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -2242,18 +2303,15 @@
         "response_token": {
           "price": 0.0012
         },
-        "cache_write_input_token": {
-          "price": 0.00002
-        },
         "cache_read_input_token": {
-          "price": 0.00045
+          "price": 2e-5
         },
         "additional_units": {
           "web_search": {
-            "price": 3.5
+            "price": 1.4
           },
           "search": {
-            "price": 3.5
+            "price": 1.4
           }
         }
       },
@@ -2263,6 +2321,9 @@
         },
         "response_token": {
           "price": 0.0006
+        },
+        "cache_read_input_token": {
+          "price": 2e-5
         }
       }
     }
@@ -2276,18 +2337,15 @@
         "response_token": {
           "price": 0.0018
         },
-        "cache_write_input_token": {
-          "price": 0.00004
-        },
         "cache_read_input_token": {
-          "price": 0.00045
+          "price": 4e-5
         },
         "additional_units": {
           "web_search": {
-            "price": 3.5
+            "price": 1.4
           },
           "search": {
-            "price": 3.5
+            "price": 1.4
           }
         }
       },
@@ -2297,6 +2355,9 @@
         },
         "response_token": {
           "price": 0.0009
+        },
+        "cache_read_input_token": {
+          "price": 4e-5
         }
       }
     }
@@ -2310,18 +2371,15 @@
         "response_token": {
           "price": 0.0012
         },
-        "cache_write_input_token": {
-          "price": 0.00002
-        },
         "cache_read_input_token": {
-          "price": 0.00045
+          "price": 2e-5
         },
         "additional_units": {
           "web_search": {
-            "price": 3.5
+            "price": 1.4
           },
           "search": {
-            "price": 3.5
+            "price": 1.4
           }
         }
       },
@@ -2331,6 +2389,9 @@
         },
         "response_token": {
           "price": 0.0006
+        },
+        "cache_read_input_token": {
+          "price": 2e-5
         }
       }
     }
@@ -2344,18 +2405,15 @@
         "response_token": {
           "price": 0.0018
         },
-        "cache_write_input_token": {
-          "price": 0.00004
-        },
         "cache_read_input_token": {
-          "price": 0.00045
+          "price": 4e-5
         },
         "additional_units": {
           "web_search": {
-            "price": 3.5
+            "price": 1.4
           },
           "search": {
-            "price": 3.5
+            "price": 1.4
           }
         }
       },
@@ -2365,6 +2423,9 @@
         },
         "response_token": {
           "price": 0.0009
+        },
+        "cache_read_input_token": {
+          "price": 4e-5
         }
       }
     }
@@ -2387,6 +2448,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -2396,6 +2460,9 @@
         },
         "response_token": {
           "price": 0.0006
+        },
+        "cache_read_input_token": {
+          "price": 2e-5
         }
       }
     }
@@ -2418,6 +2485,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -2427,6 +2497,9 @@
         },
         "response_token": {
           "price": 0.0009
+        },
+        "cache_read_input_token": {
+          "price": 4e-5
         }
       }
     }
@@ -2449,6 +2522,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -2458,6 +2534,9 @@
         },
         "response_token": {
           "price": 0.0006
+        },
+        "cache_read_input_token": {
+          "price": 2e-5
         }
       }
     }
@@ -2480,6 +2559,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -2489,6 +2571,9 @@
         },
         "response_token": {
           "price": 0.0009
+        },
+        "cache_read_input_token": {
+          "price": 4e-5
         }
       }
     }
@@ -2635,6 +2720,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -2665,6 +2753,9 @@
             "price": 1.4
           },
           "search": {
+            "price": 1.4
+          },
+          "maps": {
             "price": 1.4
           }
         }
@@ -2879,6 +2970,68 @@
         },
         "cache_read_input_token": {
           "price": 0.0000075
+        }
+      }
+    }
+  },
+  "gemini-nano-banana-2.1-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00015
+        },
+        "response_token": {
+          "price": 0.00075
+        },
+        "additional_units": {
+          "image_token": {
+            "price": 0.003
+          },
+          "web_search": {
+            "price": 1.4
+          },
+          "search": {
+            "price": 1.4
+          }
+        }
+      },
+      "batch_config": {
+        "request_token": {
+          "price": 7.5e-5
+        },
+        "response_token": {
+          "price": 0.000375
+        }
+      }
+    }
+  },
+  "gemini-nano-banana-2.1-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00015
+        },
+        "response_token": {
+          "price": 0.00075
+        },
+        "additional_units": {
+          "image_token": {
+            "price": 0.003
+          },
+          "web_search": {
+            "price": 1.4
+          },
+          "search": {
+            "price": 1.4
+          }
+        }
+      },
+      "batch_config": {
+        "request_token": {
+          "price": 7.5e-5
+        },
+        "response_token": {
+          "price": 0.000375
         }
       }
     }
@@ -3727,6 +3880,190 @@
       }
     }
   },
+  "gemini-3.1-flash-tts-preview-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0001
+        },
+        "response_token": {
+          "price": 0.002
+        }
+      },
+      "batch_config": {
+        "request_token": {
+          "price": 5e-5
+        },
+        "response_token": {
+          "price": 0.001
+        }
+      }
+    }
+  },
+  "gemini-3.1-flash-tts-preview-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0001
+        },
+        "response_token": {
+          "price": 0.002
+        }
+      },
+      "batch_config": {
+        "request_token": {
+          "price": 5e-5
+        },
+        "response_token": {
+          "price": 0.001
+        }
+      }
+    }
+  },
+  "gemini-3.5-transcribe-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.0012
+        }
+      }
+    }
+  },
+  "gemini-3.5-transcribe-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.0012
+        }
+      }
+    }
+  },
+  "gemini-3.5-transcribe-live-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00035
+        },
+        "response_token": {
+          "price": 0.0021
+        }
+      }
+    }
+  },
+  "gemini-3.5-transcribe-live-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00035
+        },
+        "response_token": {
+          "price": 0.0021
+        }
+      }
+    }
+  },
+  "gemini-transcribe-1-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000125
+        },
+        "response_token": {
+          "price": 0.00075
+        }
+      }
+    }
+  },
+  "gemini-transcribe-1-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000125
+        },
+        "response_token": {
+          "price": 0.00075
+        }
+      }
+    }
+  },
+  "gemini-transcribe-live-1-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00025
+        },
+        "response_token": {
+          "price": 0.0015
+        }
+      }
+    }
+  },
+  "gemini-transcribe-live-1-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00025
+        },
+        "response_token": {
+          "price": 0.0015
+        }
+      }
+    }
+  },
+  "gemini-3.5-live-translate-preview-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00035
+        },
+        "response_token": {
+          "price": 0.0021
+        }
+      }
+    }
+  },
+  "gemini-3.5-live-translate-preview-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00035
+        },
+        "response_token": {
+          "price": 0.0021
+        }
+      }
+    }
+  },
+  "gemini-4-live-translate-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00035
+        },
+        "response_token": {
+          "price": 0.0021
+        }
+      }
+    }
+  },
+  "gemini-4-live-translate-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00035
+        },
+        "response_token": {
+          "price": 0.0021
+        }
+      }
+    }
+  },
   "gemini-embedding-2-preview-lte-128k": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -3781,6 +4118,150 @@
       "batch_config": {
         "request_token": {
           "price": 0.00001
+        }
+      }
+    }
+  },
+  "gemini-decision-1-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 1e-5
+        },
+        "response_token": {
+          "price": 0
+        }
+      }
+    }
+  },
+  "gemini-decision-1-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 1e-5
+        },
+        "response_token": {
+          "price": 0
+        }
+      }
+    }
+  },
+  "lyria-3.5-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        }
+      },
+      "fixed_cost": {
+        "request": {
+          "price": 8
+        },
+        "response": {
+          "price": 0
+        }
+      }
+    }
+  },
+  "lyria-3.5-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        }
+      },
+      "fixed_cost": {
+        "request": {
+          "price": 8
+        },
+        "response": {
+          "price": 0
+        }
+      }
+    }
+  },
+  "lyria-3-clip-preview-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        }
+      },
+      "fixed_cost": {
+        "request": {
+          "price": 4
+        },
+        "response": {
+          "price": 0
+        }
+      }
+    }
+  },
+  "lyria-3-clip-preview-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        }
+      },
+      "fixed_cost": {
+        "request": {
+          "price": 4
+        },
+        "response": {
+          "price": 0
+        }
+      }
+    }
+  },
+  "lyria-3-pro-preview-lte-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        }
+      },
+      "fixed_cost": {
+        "request": {
+          "price": 8
+        },
+        "response": {
+          "price": 0
+        }
+      }
+    }
+  },
+  "lyria-3-pro-preview-gt-128k": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        }
+      },
+      "fixed_cost": {
+        "request": {
+          "price": 8
+        },
+        "response": {
+          "price": 0
         }
       }
     }
@@ -4015,6 +4496,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -4045,6 +4529,9 @@
             "price": 1.4
           },
           "search": {
+            "price": 1.4
+          },
+          "maps": {
             "price": 1.4
           }
         }
@@ -4077,6 +4564,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -4107,6 +4597,9 @@
             "price": 1.4
           },
           "search": {
+            "price": 1.4
+          },
+          "maps": {
             "price": 1.4
           }
         }
@@ -4201,6 +4694,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -4231,6 +4727,9 @@
             "price": 1.4
           },
           "search": {
+            "price": 1.4
+          },
+          "maps": {
             "price": 1.4
           }
         }
@@ -4263,6 +4762,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -4293,6 +4795,9 @@
             "price": 1.4
           },
           "search": {
+            "price": 1.4
+          },
+          "maps": {
             "price": 1.4
           }
         }
@@ -4325,6 +4830,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -4356,6 +4864,9 @@
           },
           "search": {
             "price": 1.4
+          },
+          "maps": {
+            "price": 1.4
           }
         }
       },
@@ -4381,14 +4892,14 @@
         "cache_read_input_token": {
           "price": 0.0000075
         },
-        "cache_write_input_token": {
-          "price": 0.0001875
-        },
         "additional_units": {
           "web_search": {
             "price": 1.4
           },
           "search": {
+            "price": 1.4
+          },
+          "maps": {
             "price": 1.4
           }
         }
@@ -4415,14 +4926,14 @@
         "cache_read_input_token": {
           "price": 0.0000075
         },
-        "cache_write_input_token": {
-          "price": 0.0001875
-        },
         "additional_units": {
           "web_search": {
             "price": 1.4
           },
           "search": {
+            "price": 1.4
+          },
+          "maps": {
             "price": 1.4
           }
         }
