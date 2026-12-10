@@ -4311,56 +4311,6 @@
             }
           }
         },
-        "af-south-1,ap-east-1,ap-northeast-3,ap-south-2,ap-southeast-3,ap-southeast-4,ap-southeast-5,ap-southeast-6,ap-southeast-7,ca-central-1,ca-west-1,eu-central-2,me-central-1,me-south-1,mx-central-1,sa-east-1,us-east-2,us-gov-east-1,us-west-2": {
-          "execution_modes": {
-            "standard": {
-              "pricing_config": {
-                "pay_as_you_go": {
-                  "request_token": {
-                    "price": 0.0000035
-                  },
-                  "response_token": {
-                    "price": 0.000014
-                  },
-                  "cache_write_input_token": {
-                    "price": 0
-                  },
-                  "cache_read_input_token": {
-                    "price": 0.000000875
-                  },
-                  "additional_units": {
-                    "cache_write_1h": {
-                      "price": 0
-                    }
-                  }
-                }
-              }
-            },
-            "batch": {
-              "pricing_config": {
-                "pay_as_you_go": {
-                  "request_token": {
-                    "price": 0.00000175
-                  },
-                  "response_token": {
-                    "price": 0.000007
-                  },
-                  "cache_write_input_token": {
-                    "price": 0
-                  },
-                  "cache_read_input_token": {
-                    "price": 0.000000875
-                  },
-                  "additional_units": {
-                    "cache_write_1h": {
-                      "price": 0
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
         "ap-northeast-1,us-gov-west-1": {
           "execution_modes": {
             "standard": {
@@ -4517,16 +4467,16 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
-                    "price": 0.000003605
+                    "price": 0.0000037
                   },
                   "response_token": {
-                    "price": 0.00001442
+                    "price": 0.0000148
                   },
                   "cache_write_input_token": {
                     "price": 0
                   },
                   "cache_read_input_token": {
-                    "price": 0.00000090125
+                    "price": 0.000000925
                   },
                   "additional_units": {
                     "cache_write_1h": {
@@ -4540,10 +4490,10 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
-                    "price": 0.0000018025
+                    "price": 0.00000185
                   },
                   "response_token": {
-                    "price": 0.00000721
+                    "price": 0.0000074
                   },
                   "cache_write_input_token": {
                     "price": 0
@@ -9224,6 +9174,58 @@
               }
             }
           }
+        },
+        "eu-central-1,eu-north-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00006
+                  },
+                  "response_token": {
+                    "price": 0.00018
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000105
+                  },
+                  "response_token": {
+                    "price": 0.000315
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00003
+                  },
+                  "response_token": {
+                    "price": 0.00009
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00003
+                  },
+                  "response_token": {
+                    "price": 0.00009
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }
@@ -9293,7 +9295,7 @@
             }
           }
         },
-        "ap-northeast-1,ap-south-1,eu-south-1,eu-west-1,sa-east-1": {
+        "ap-northeast-1,ap-south-1,eu-south-1,eu-west-1,sa-east-1,eu-central-1,eu-north-1": {
           "execution_modes": {
             "standard": {
               "pricing_config": {
@@ -9517,7 +9519,7 @@
             }
           }
         },
-        "ap-northeast-1,ap-south-1,eu-south-1,eu-west-1,sa-east-1": {
+        "ap-northeast-1,ap-south-1,eu-south-1,eu-west-1,sa-east-1,eu-central-1,eu-north-1": {
           "execution_modes": {
             "standard": {
               "pricing_config": {
@@ -9741,7 +9743,7 @@
             }
           }
         },
-        "ap-northeast-1,ap-south-1,eu-south-1,eu-west-1,sa-east-1": {
+        "ap-northeast-1,ap-south-1,sa-east-1,eu-central-1,eu-north-1": {
           "execution_modes": {
             "standard": {
               "pricing_config": {
@@ -9763,6 +9765,58 @@
                   },
                   "response_token": {
                     "price": 0.000042
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000012
+                  },
+                  "response_token": {
+                    "price": 0.000012
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000012
+                  },
+                  "response_token": {
+                    "price": 0.000012
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-south-1,eu-west-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000023
+                  },
+                  "response_token": {
+                    "price": 0.000023
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00004
+                  },
+                  "response_token": {
+                    "price": 0.00004
                   }
                 }
               }
@@ -9875,10 +9929,10 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
-                    "price": 0.0000155
+                    "price": 0.000015
                   },
                   "response_token": {
-                    "price": 0.0000155
+                    "price": 0.000015
                   }
                 }
               }
@@ -9887,10 +9941,10 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
-                    "price": 0.0000155
+                    "price": 0.000015
                   },
                   "response_token": {
-                    "price": 0.0000155
+                    "price": 0.000015
                   }
                 }
               }
@@ -10120,6 +10174,110 @@
               }
             }
           }
+        },
+        "eu-west-1,eu-south-1,eu-central-1,eu-north-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00006
+                  },
+                  "response_token": {
+                    "price": 0.00018
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000105
+                  },
+                  "response_token": {
+                    "price": 0.000315
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00003
+                  },
+                  "response_token": {
+                    "price": 0.00009
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00003
+                  },
+                  "response_token": {
+                    "price": 0.00009
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-west-2": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000775
+                  },
+                  "response_token": {
+                    "price": 0.0002325
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000135625
+                  },
+                  "response_token": {
+                    "price": 0.000406875
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00003875
+                  },
+                  "response_token": {
+                    "price": 0.00011625
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00003875
+                  },
+                  "response_token": {
+                    "price": 0.00011625
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }
@@ -10219,10 +10377,10 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
-                    "price": 0.0000025
+                    "price": 0.000003
                   },
                   "response_token": {
-                    "price": 0.0000025
+                    "price": 0.000003
                   }
                 }
               }
@@ -10231,10 +10389,10 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
-                    "price": 0.0000025
+                    "price": 0.000003
                   },
                   "response_token": {
-                    "price": 0.0000025
+                    "price": 0.000003
                   }
                 }
               }
@@ -10311,10 +10469,10 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
-                    "price": 0.0000105
+                    "price": 0.000011
                   },
                   "response_token": {
-                    "price": 0.0000105
+                    "price": 0.000011
                   }
                 }
               }
@@ -10339,6 +10497,58 @@
                   },
                   "response_token": {
                     "price": 0.000003
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-central-1,eu-north-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000048
+                  },
+                  "response_token": {
+                    "price": 0.0000048
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000084
+                  },
+                  "response_token": {
+                    "price": 0.0000084
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000024
+                  },
+                  "response_token": {
+                    "price": 0.0000024
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000024
+                  },
+                  "response_token": {
+                    "price": 0.0000024
                   }
                 }
               }
@@ -10413,7 +10623,7 @@
             }
           }
         },
-        "ap-northeast-1,sa-east-1": {
+        "ap-northeast-1,sa-east-1,eu-central-1,eu-north-1": {
           "execution_modes": {
             "standard": {
               "pricing_config": {
@@ -10912,6 +11122,110 @@
               }
             }
           }
+        },
+        "eu-west-1,eu-south-1,eu-central-1,eu-north-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000072
+                  },
+                  "response_token": {
+                    "price": 0.0003
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000126
+                  },
+                  "response_token": {
+                    "price": 0.000525
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000036
+                  },
+                  "response_token": {
+                    "price": 0.00015
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000036
+                  },
+                  "response_token": {
+                    "price": 0.00015
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-west-2": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000093
+                  },
+                  "response_token": {
+                    "price": 0.0003875
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00016275
+                  },
+                  "response_token": {
+                    "price": 0.000678125
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000465
+                  },
+                  "response_token": {
+                    "price": 0.00019375
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000465
+                  },
+                  "response_token": {
+                    "price": 0.00019375
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }
@@ -11092,13 +11406,13 @@
     "pricing_config": {
       "pay_as_you_go": {
         "request_token": {
-          "price": 0.0003
+          "price": 0.00033
         },
         "response_token": {
-          "price": 0.0015
+          "price": 0.00165
         },
         "cache_read_input_token": {
-          "price": 0.00003
+          "price": 0.000033
         },
         "cache_write_input_token": {
           "price": 0.000375
@@ -11113,64 +11427,6 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
-                    "price": 0.0003
-                  },
-                  "response_token": {
-                    "price": 0.0015
-                  },
-                  "cache_read_input_token": {
-                    "price": 0.00003
-                  },
-                  "cache_write_input_token": {
-                    "price": 0.000375
-                  }
-                }
-              }
-            },
-            "priority": {
-              "pricing_config": {
-                "pay_as_you_go": {
-                  "request_token": {
-                    "price": 0.000525
-                  },
-                  "response_token": {
-                    "price": 0.002625
-                  },
-                  "cache_read_input_token": {
-                    "price": 0.0000525
-                  },
-                  "cache_write_input_token": {
-                    "price": 0.00065625
-                  }
-                }
-              }
-            },
-            "flex": {
-              "pricing_config": {
-                "pay_as_you_go": {
-                  "request_token": {
-                    "price": 0.00015
-                  },
-                  "response_token": {
-                    "price": 0.00075
-                  },
-                  "cache_read_input_token": {
-                    "price": 0.000015
-                  },
-                  "cache_write_input_token": {
-                    "price": 0.0001875
-                  }
-                }
-              }
-            }
-          }
-        },
-        "us-east-1,us-east-2,us-west-1,us-west-2": {
-          "execution_modes": {
-            "standard": {
-              "pricing_config": {
-                "pay_as_you_go": {
-                  "request_token": {
                     "price": 0.00033
                   },
                   "response_token": {
@@ -11180,7 +11436,7 @@
                     "price": 0.000033
                   },
                   "cache_write_input_token": {
-                    "price": 0.0004125
+                    "price": 0.000375
                   }
                 }
               }
@@ -11198,7 +11454,7 @@
                     "price": 0.00005775
                   },
                   "cache_write_input_token": {
-                    "price": 0.00072188
+                    "price": 0.00065625
                   }
                 }
               }
@@ -11216,7 +11472,65 @@
                     "price": 0.0000165
                   },
                   "cache_write_input_token": {
-                    "price": 0.00020625
+                    "price": 0.0001875
+                  }
+                }
+              }
+            }
+          }
+        },
+        "us-gov-west-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000396
+                  },
+                  "response_token": {
+                    "price": 0.00198
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000396
+                  },
+                  "cache_write_input_token": {
+                    "price": 0.000375
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000693
+                  },
+                  "response_token": {
+                    "price": 0.003465
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000693
+                  },
+                  "cache_write_input_token": {
+                    "price": 0.00065625
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000198
+                  },
+                  "response_token": {
+                    "price": 0.00099
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000198
+                  },
+                  "cache_write_input_token": {
+                    "price": 0.0001875
                   }
                 }
               }
@@ -13456,7 +13770,7 @@
                     "price": 0.000018
                   },
                   "response_token": {
-                    "price": 0.000145
+                    "price": 0.000144
                   }
                 }
               }
@@ -13468,7 +13782,7 @@
                     "price": 0.0000315
                   },
                   "response_token": {
-                    "price": 0.00025375
+                    "price": 0.000254
                   }
                 }
               }
@@ -13480,7 +13794,7 @@
                     "price": 0.000009
                   },
                   "response_token": {
-                    "price": 0.0000725
+                    "price": 0.000072
                   }
                 }
               }
@@ -13492,7 +13806,7 @@
                     "price": 0.000009
                   },
                   "response_token": {
-                    "price": 0.0000725
+                    "price": 0.000072
                   }
                 }
               }
@@ -13508,7 +13822,7 @@
                     "price": 0.000018
                   },
                   "response_token": {
-                    "price": 0.000141
+                    "price": 0.000144
                   }
                 }
               }
@@ -13520,7 +13834,7 @@
                     "price": 0.0000315
                   },
                   "response_token": {
-                    "price": 0.00024675
+                    "price": 0.000247
                   }
                 }
               }
@@ -13532,7 +13846,7 @@
                     "price": 0.000009
                   },
                   "response_token": {
-                    "price": 0.0000705
+                    "price": 0.000071
                   }
                 }
               }
@@ -13544,7 +13858,7 @@
                     "price": 0.000009
                   },
                   "response_token": {
-                    "price": 0.0000705
+                    "price": 0.000072
                   }
                 }
               }
@@ -13649,6 +13963,58 @@
                   },
                   "response_token": {
                     "price": 0.000093
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-central-1,eu-north-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000168
+                  },
+                  "response_token": {
+                    "price": 0.000144
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000294
+                  },
+                  "response_token": {
+                    "price": 0.000252
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000084
+                  },
+                  "response_token": {
+                    "price": 0.000072
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000084
+                  },
+                  "response_token": {
+                    "price": 0.000072
                   }
                 }
               }
@@ -13775,7 +14141,7 @@
             }
           }
         },
-        "ap-south-1,eu-south-1,eu-west-1": {
+        "ap-south-1": {
           "execution_modes": {
             "standard": {
               "pricing_config": {
@@ -13821,6 +14187,58 @@
                   },
                   "response_token": {
                     "price": 0.0001565
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-south-1,eu-west-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000062
+                  },
+                  "response_token": {
+                    "price": 0.000312
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0001085
+                  },
+                  "response_token": {
+                    "price": 0.000546
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000031
+                  },
+                  "response_token": {
+                    "price": 0.000156
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000031
+                  },
+                  "response_token": {
+                    "price": 0.000156
                   }
                 }
               }
@@ -13925,6 +14343,58 @@
                   },
                   "response_token": {
                     "price": 0.000206
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-central-1,eu-north-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000636
+                  },
+                  "response_token": {
+                    "price": 0.0003192
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0001113
+                  },
+                  "response_token": {
+                    "price": 0.0005586
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000318
+                  },
+                  "response_token": {
+                    "price": 0.0001596
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000318
+                  },
+                  "response_token": {
+                    "price": 0.0001596
                   }
                 }
               }
@@ -14887,10 +15357,10 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
-                    "price": 0.00000721
+                    "price": 0.000007
                   },
                   "response_token": {
-                    "price": 0.0000412
+                    "price": 0.000041
                   }
                 }
               }
@@ -14899,10 +15369,10 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
-                    "price": 0.0000126175
+                    "price": 0.00001225
                   },
                   "response_token": {
-                    "price": 0.0000721
+                    "price": 0.00007175
                   }
                 }
               }
@@ -14911,10 +15381,10 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
-                    "price": 0.000003605
+                    "price": 0.0000035
                   },
                   "response_token": {
-                    "price": 0.0000206
+                    "price": 0.0000205
                   }
                 }
               }
@@ -14923,10 +15393,10 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
-                    "price": 0.000003605
+                    "price": 0.0000035
                   },
                   "response_token": {
-                    "price": 0.0000206
+                    "price": 0.0000205
                   }
                 }
               }
@@ -18133,6 +18603,29 @@
       }
     }
   },
+  "us-gov.anthropic.claude-sonnet-5-5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00024
+        },
+        "response_token": {
+          "price": 0.0012
+        },
+        "cache_write_input_token": {
+          "price": 0.0003
+        },
+        "cache_read_input_token": {
+          "price": 0.000012
+        },
+        "additional_units": {
+          "cache_write_1h": {
+            "price": 0.00048
+          }
+        }
+      }
+    }
+  },
   "anthropic.claude-sonnet-5-v1": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -20473,6 +20966,566 @@
               }
             }
           }
+        },
+        "ca-central-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000352
+                  },
+                  "response_token": {
+                    "price": 0.000297
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000088
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000616
+                  },
+                  "response_token": {
+                    "price": 0.00051975
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000154
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000176
+                  },
+                  "response_token": {
+                    "price": 0.0001485
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000044
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000176
+                  },
+                  "response_token": {
+                    "price": 0.00014685
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-west-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000374
+                  },
+                  "response_token": {
+                    "price": 0.0003157
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000935
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00006545
+                  },
+                  "response_token": {
+                    "price": 0.000552475
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000163625
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000187
+                  },
+                  "response_token": {
+                    "price": 0.00015785
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004675
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000187
+                  },
+                  "response_token": {
+                    "price": 0.00015785
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-south-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000528
+                  },
+                  "response_token": {
+                    "price": 0.0004411
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000132
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000924
+                  },
+                  "response_token": {
+                    "price": 0.000771925
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000231
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000264
+                  },
+                  "response_token": {
+                    "price": 0.00022055
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000066
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000264
+                  },
+                  "response_token": {
+                    "price": 0.00022055
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ap-northeast-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000396
+                  },
+                  "response_token": {
+                    "price": 0.0003311
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000099
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000693
+                  },
+                  "response_token": {
+                    "price": 0.000579425
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000017325
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000198
+                  },
+                  "response_token": {
+                    "price": 0.00016555
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000495
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000198
+                  },
+                  "response_token": {
+                    "price": 0.00016555
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-central-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000429
+                  },
+                  "response_token": {
+                    "price": 0.0003597
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000010725
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000075075
+                  },
+                  "response_token": {
+                    "price": 0.000629475
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000187688
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00002145
+                  },
+                  "response_token": {
+                    "price": 0.00017985
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000053625
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00002145
+                  },
+                  "response_token": {
+                    "price": 0.00019785
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-south-2": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000363
+                  },
+                  "response_token": {
+                    "price": 0.0003205
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000009075
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000063525
+                  },
+                  "response_token": {
+                    "price": 0.000560875
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000158813
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00001815
+                  },
+                  "response_token": {
+                    "price": 0.00016025
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000045375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00001815
+                  },
+                  "response_token": {
+                    "price": 0.00015125
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-west-3": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000484
+                  },
+                  "response_token": {
+                    "price": 0.0004059
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000121
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000847
+                  },
+                  "response_token": {
+                    "price": 0.000710325
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000021175
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000242
+                  },
+                  "response_token": {
+                    "price": 0.00020295
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000605
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000242
+                  },
+                  "response_token": {
+                    "price": 0.00020295
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-north-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000363
+                  },
+                  "response_token": {
+                    "price": 0.0002992
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000009075
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000063525
+                  },
+                  "response_token": {
+                    "price": 0.0005236
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000158813
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00001815
+                  },
+                  "response_token": {
+                    "price": 0.0001496
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000045375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00001815
+                  },
+                  "response_token": {
+                    "price": 0.0001496
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }
@@ -20565,6 +21618,986 @@
               }
             }
           }
+        },
+        "ca-central-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000032
+                  },
+                  "response_token": {
+                    "price": 0.000267
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000008
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000056
+                  },
+                  "response_token": {
+                    "price": 0.00046725
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000014
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000016
+                  },
+                  "response_token": {
+                    "price": 0.0001335
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000016
+                  },
+                  "response_token": {
+                    "price": 0.0001335
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-west-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000034
+                  },
+                  "response_token": {
+                    "price": 0.000287
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000085
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000595
+                  },
+                  "response_token": {
+                    "price": 0.00050225
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000014875
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000017
+                  },
+                  "response_token": {
+                    "price": 0.0001435
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000425
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000017
+                  },
+                  "response_token": {
+                    "price": 0.0001435
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ap-southeast-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000041
+                  },
+                  "response_token": {
+                    "price": 0.000339
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00001025
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00007175
+                  },
+                  "response_token": {
+                    "price": 0.00059325
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000179375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000205
+                  },
+                  "response_token": {
+                    "price": 0.0001695
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000005125
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000205
+                  },
+                  "response_token": {
+                    "price": 0.0001695
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-south-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000481
+                  },
+                  "response_token": {
+                    "price": 0.00041
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000825
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000084175
+                  },
+                  "response_token": {
+                    "price": 0.0007175
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000144375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00002405
+                  },
+                  "response_token": {
+                    "price": 0.000205
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004125
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000024
+                  },
+                  "response_token": {
+                    "price": 0.0002005
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ap-northeast-2": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000036
+                  },
+                  "response_token": {
+                    "price": 0.000296
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000009
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000063
+                  },
+                  "response_token": {
+                    "price": 0.000518
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00001575
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000018
+                  },
+                  "response_token": {
+                    "price": 0.000148
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000045
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000018
+                  },
+                  "response_token": {
+                    "price": 0.000148
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ap-northeast-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000036
+                  },
+                  "response_token": {
+                    "price": 0.000301
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000009
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000063
+                  },
+                  "response_token": {
+                    "price": 0.00052675
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00001575
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000018
+                  },
+                  "response_token": {
+                    "price": 0.0001505
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000045
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000018
+                  },
+                  "response_token": {
+                    "price": 0.0001505
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-central-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000039
+                  },
+                  "response_token": {
+                    "price": 0.000327
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000975
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00006825
+                  },
+                  "response_token": {
+                    "price": 0.00057225
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000170625
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000195
+                  },
+                  "response_token": {
+                    "price": 0.0001635
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004875
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000195
+                  },
+                  "response_token": {
+                    "price": 0.0001635
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-south-2": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000033
+                  },
+                  "response_token": {
+                    "price": 0.000275
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000825
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00005775
+                  },
+                  "response_token": {
+                    "price": 0.00048125
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000144375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000165
+                  },
+                  "response_token": {
+                    "price": 0.0001375
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004125
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000165
+                  },
+                  "response_token": {
+                    "price": 0.0001375
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ap-south-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000035
+                  },
+                  "response_token": {
+                    "price": 0.000295
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000875
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00006125
+                  },
+                  "response_token": {
+                    "price": 0.00051625
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000153125
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000175
+                  },
+                  "response_token": {
+                    "price": 0.0001475
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000175
+                  },
+                  "response_token": {
+                    "price": 0.0001475
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ap-southeast-2": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000032
+                  },
+                  "response_token": {
+                    "price": 0.000263
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000008
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000056
+                  },
+                  "response_token": {
+                    "price": 0.00046025
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000014
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000016
+                  },
+                  "response_token": {
+                    "price": 0.0001315
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000016
+                  },
+                  "response_token": {
+                    "price": 0.0001315
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-west-3": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000044
+                  },
+                  "response_token": {
+                    "price": 0.000369
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000011
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000077
+                  },
+                  "response_token": {
+                    "price": 0.00064575
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00001925
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000022
+                  },
+                  "response_token": {
+                    "price": 0.0001845
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000055
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000022
+                  },
+                  "response_token": {
+                    "price": 0.0001845
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-north-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000033
+                  },
+                  "response_token": {
+                    "price": 0.000272
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000825
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00005775
+                  },
+                  "response_token": {
+                    "price": 0.000476
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000144375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000165
+                  },
+                  "response_token": {
+                    "price": 0.000136
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004125
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000195
+                  },
+                  "response_token": {
+                    "price": 0.000136
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-west-2": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000042
+                  },
+                  "response_token": {
+                    "price": 0.000352
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000105
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000735
+                  },
+                  "response_token": {
+                    "price": 0.000616
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000018375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000021
+                  },
+                  "response_token": {
+                    "price": 0.000176
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000525
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000021
+                  },
+                  "response_token": {
+                    "price": 0.000176
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ap-southeast-4": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000033
+                  },
+                  "response_token": {
+                    "price": 0.000271
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000825
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00005775
+                  },
+                  "response_token": {
+                    "price": 0.00047425
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000144375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000165
+                  },
+                  "response_token": {
+                    "price": 0.0001355
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004125
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000165
+                  },
+                  "response_token": {
+                    "price": 0.0001355
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }
@@ -20573,16 +22606,650 @@
     "pricing_config": {
       "pay_as_you_go": {
         "request_token": {
-          "price": 0.00003
+          "price": 0.000033
         },
         "response_token": {
-          "price": 0.00025
+          "price": 0.000275
         },
         "cache_read_input_token": {
-          "price": 0.0000075
+          "price": 0.00000825
         },
         "cache_write_input_token": {
           "price": 0
+        }
+      }
+    },
+    "custom_pricing": {
+      "regions": {
+        "default": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000033
+                  },
+                  "response_token": {
+                    "price": 0.000275
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000825
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00005775
+                  },
+                  "response_token": {
+                    "price": 0.00048125
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000144375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000165
+                  },
+                  "response_token": {
+                    "price": 0.0001375
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004125
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000165
+                  },
+                  "response_token": {
+                    "price": 0.0001375
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ca-central-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000352
+                  },
+                  "response_token": {
+                    "price": 0.000297
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000088
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000616
+                  },
+                  "response_token": {
+                    "price": 0.00051975
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000154
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000176
+                  },
+                  "response_token": {
+                    "price": 0.0001485
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000044
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000176
+                  },
+                  "response_token": {
+                    "price": 0.00014685
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-west-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000374
+                  },
+                  "response_token": {
+                    "price": 0.0003157
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000935
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00006545
+                  },
+                  "response_token": {
+                    "price": 0.000552475
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000163625
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000187
+                  },
+                  "response_token": {
+                    "price": 0.00015785
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004675
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000187
+                  },
+                  "response_token": {
+                    "price": 0.00015785
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-south-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000528
+                  },
+                  "response_token": {
+                    "price": 0.0004411
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000132
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000924
+                  },
+                  "response_token": {
+                    "price": 0.000771925
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000231
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000264
+                  },
+                  "response_token": {
+                    "price": 0.00022055
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000066
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000264
+                  },
+                  "response_token": {
+                    "price": 0.00022055
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ap-northeast-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000396
+                  },
+                  "response_token": {
+                    "price": 0.0003311
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000099
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000693
+                  },
+                  "response_token": {
+                    "price": 0.000579425
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000017325
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000198
+                  },
+                  "response_token": {
+                    "price": 0.00016555
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000495
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000198
+                  },
+                  "response_token": {
+                    "price": 0.00016555
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-central-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000429
+                  },
+                  "response_token": {
+                    "price": 0.0003597
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000010725
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000075075
+                  },
+                  "response_token": {
+                    "price": 0.000629475
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000187688
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00002145
+                  },
+                  "response_token": {
+                    "price": 0.00017985
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000053625
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00002145
+                  },
+                  "response_token": {
+                    "price": 0.00019785
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-south-2": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000363
+                  },
+                  "response_token": {
+                    "price": 0.0003205
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000009075
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000063525
+                  },
+                  "response_token": {
+                    "price": 0.000560875
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000158813
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00001815
+                  },
+                  "response_token": {
+                    "price": 0.00016025
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000045375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00001815
+                  },
+                  "response_token": {
+                    "price": 0.00015125
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-west-3": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000484
+                  },
+                  "response_token": {
+                    "price": 0.0004059
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000121
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000847
+                  },
+                  "response_token": {
+                    "price": 0.000710325
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000021175
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000242
+                  },
+                  "response_token": {
+                    "price": 0.00020295
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000605
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000242
+                  },
+                  "response_token": {
+                    "price": 0.00020295
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-north-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000363
+                  },
+                  "response_token": {
+                    "price": 0.0002992
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000009075
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000063525
+                  },
+                  "response_token": {
+                    "price": 0.0005236
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000158813
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00001815
+                  },
+                  "response_token": {
+                    "price": 0.0001496
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000045375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00001815
+                  },
+                  "response_token": {
+                    "price": 0.0001496
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }
@@ -20591,16 +23258,650 @@
     "pricing_config": {
       "pay_as_you_go": {
         "request_token": {
-          "price": 0.00003
+          "price": 0.000033
         },
         "response_token": {
-          "price": 0.00025
+          "price": 0.000275
         },
         "cache_read_input_token": {
-          "price": 0.0000075
+          "price": 0.00000825
         },
         "cache_write_input_token": {
           "price": 0
+        }
+      }
+    },
+    "custom_pricing": {
+      "regions": {
+        "default": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000033
+                  },
+                  "response_token": {
+                    "price": 0.000275
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000825
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00005775
+                  },
+                  "response_token": {
+                    "price": 0.00048125
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000144375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000165
+                  },
+                  "response_token": {
+                    "price": 0.0001375
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004125
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000165
+                  },
+                  "response_token": {
+                    "price": 0.0001375
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ca-central-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000352
+                  },
+                  "response_token": {
+                    "price": 0.000297
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000088
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000616
+                  },
+                  "response_token": {
+                    "price": 0.00051975
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000154
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000176
+                  },
+                  "response_token": {
+                    "price": 0.0001485
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000044
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000176
+                  },
+                  "response_token": {
+                    "price": 0.00014685
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-west-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000374
+                  },
+                  "response_token": {
+                    "price": 0.0003157
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000935
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00006545
+                  },
+                  "response_token": {
+                    "price": 0.000552475
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000163625
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000187
+                  },
+                  "response_token": {
+                    "price": 0.00015785
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000004675
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000187
+                  },
+                  "response_token": {
+                    "price": 0.00015785
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-south-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000528
+                  },
+                  "response_token": {
+                    "price": 0.0004411
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000132
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000924
+                  },
+                  "response_token": {
+                    "price": 0.000771925
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000231
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000264
+                  },
+                  "response_token": {
+                    "price": 0.00022055
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000066
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000264
+                  },
+                  "response_token": {
+                    "price": 0.00022055
+                  }
+                }
+              }
+            }
+          }
+        },
+        "ap-northeast-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000396
+                  },
+                  "response_token": {
+                    "price": 0.0003311
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000099
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000693
+                  },
+                  "response_token": {
+                    "price": 0.000579425
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000017325
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000198
+                  },
+                  "response_token": {
+                    "price": 0.00016555
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000495
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000198
+                  },
+                  "response_token": {
+                    "price": 0.00016555
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-central-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000429
+                  },
+                  "response_token": {
+                    "price": 0.0003597
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000010725
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000075075
+                  },
+                  "response_token": {
+                    "price": 0.000629475
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000187688
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00002145
+                  },
+                  "response_token": {
+                    "price": 0.00017985
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000053625
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00002145
+                  },
+                  "response_token": {
+                    "price": 0.00019785
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-south-2": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000363
+                  },
+                  "response_token": {
+                    "price": 0.0003205
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000009075
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000063525
+                  },
+                  "response_token": {
+                    "price": 0.000560875
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000158813
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00001815
+                  },
+                  "response_token": {
+                    "price": 0.00016025
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000045375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00001815
+                  },
+                  "response_token": {
+                    "price": 0.00015125
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-west-3": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000484
+                  },
+                  "response_token": {
+                    "price": 0.0004059
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000121
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000847
+                  },
+                  "response_token": {
+                    "price": 0.000710325
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000021175
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000242
+                  },
+                  "response_token": {
+                    "price": 0.00020295
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000605
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000242
+                  },
+                  "response_token": {
+                    "price": 0.00020295
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eu-north-1": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000363
+                  },
+                  "response_token": {
+                    "price": 0.0002992
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000009075
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000063525
+                  },
+                  "response_token": {
+                    "price": 0.0005236
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000158813
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00001815
+                  },
+                  "response_token": {
+                    "price": 0.0001496
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000045375
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00001815
+                  },
+                  "response_token": {
+                    "price": 0.0001496
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }
