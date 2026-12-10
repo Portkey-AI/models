@@ -2905,6 +2905,12 @@
                   },
                   "response_token": {
                     "price": 0.000825
+                  },
+                  "cache_read_input_token": {
+                    "price": 0
+                  },
+                  "cache_write_input_token": {
+                    "price": 0
                   }
                 }
               }
@@ -3070,6 +3076,62 @@
         },
         "response_token": {
           "price": 0.00032
+        }
+      }
+    },
+    "custom_pricing": {
+      "regions": {
+        "default": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0001
+                  },
+                  "response_token": {
+                    "price": 0.00032
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000175
+                  },
+                  "response_token": {
+                    "price": 0.00056
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00005
+                  },
+                  "response_token": {
+                    "price": 0.00016
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00005
+                  },
+                  "response_token": {
+                    "price": 0.00016
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }
@@ -3711,6 +3773,89 @@
                         }
                       }
                     }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "xai.grok-4.3": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000125
+        },
+        "response_token": {
+          "price": 0.00025
+        },
+        "cache_read_input_token": {
+          "price": 0.00002
+        }
+      }
+    },
+    "custom_pricing": {
+      "regions": {
+        "default": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000125
+                  },
+                  "response_token": {
+                    "price": 0.00025
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00002
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00021875
+                  },
+                  "response_token": {
+                    "price": 0.0004375
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000035
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000625
+                  },
+                  "response_token": {
+                    "price": 0.000125
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00001
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000625
+                  },
+                  "response_token": {
+                    "price": 0.000125
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00001
                   }
                 }
               }

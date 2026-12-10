@@ -650,6 +650,23 @@
     "type": { "primary": "chat", "supported": ["tools", "image"] }
   },
 
+  "xai.grok-4.3": {
+    "params": [
+      { "key": "max_tokens", "maxValue": 131072 },
+      {
+        "key": "reasoning",
+        "properties": {
+          "effort": {
+            "type": "string",
+            "enum": ["none", "low", "medium", "high"]
+          }
+        },
+        "defaultValue": { "effort": "low" },
+        "skipValues": [null]
+      }
+    ],
+    "type": { "primary": "chat", "supported": ["image", "tools"] }
+  },
   "xai.grok-4.6": {
     "params": [
       { "key": "max_tokens", "maxValue": 32768 },
