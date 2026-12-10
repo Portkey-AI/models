@@ -1704,6 +1704,120 @@
     ],
     "type": { "primary": "chat", "supported": ["image", "audio", "tools"] }
   },
+  "gemini-omni-1.2-flash": {
+    "name": "gemini-omni-1.2-flash",
+    "params": [
+      { "key": "max_tokens", "maxValue": 57920 },
+      {
+        "key": "response_format",
+        "defaultValue": null,
+        "options": [
+          {
+            "value": null,
+            "name": "Text"
+          },
+          {
+            "value": "json_object",
+            "name": "JSON Object",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string", "value": "json_object" }
+              }
+            }
+          },
+          {
+            "value": "json_schema",
+            "name": "JSON Schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string", "value": "json_schema" },
+                "json_schema": { "type": "object" }
+              }
+            },
+            "params": { "key": "json_schema", "defaultValue": null, "type": "json", "skipValues": [null] }
+          }
+        ],
+        "skipValues": [null],
+        "type": "string"
+      },
+      {
+        "key": "thinking",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["enabled", "disabled"]
+          },
+          "budget_tokens": {
+            "type": "number",
+            "minValue": 0,
+            "maxValue": 24576
+          }
+        },
+        "defaultValue": null,
+        "skipValues": [null]
+      }
+    ],
+    "type": { "primary": "chat", "supported": ["image", "audio", "tools"] }
+  },
+  "gemini-omni-1.1-flash": {
+    "name": "gemini-omni-1.1-flash",
+    "params": [
+      { "key": "max_tokens", "maxValue": 57920 },
+      {
+        "key": "response_format",
+        "defaultValue": null,
+        "options": [
+          {
+            "value": null,
+            "name": "Text"
+          },
+          {
+            "value": "json_object",
+            "name": "JSON Object",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string", "value": "json_object" }
+              }
+            }
+          },
+          {
+            "value": "json_schema",
+            "name": "JSON Schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string", "value": "json_schema" },
+                "json_schema": { "type": "object" }
+              }
+            },
+            "params": { "key": "json_schema", "defaultValue": null, "type": "json", "skipValues": [null] }
+          }
+        ],
+        "skipValues": [null],
+        "type": "string"
+      },
+      {
+        "key": "thinking",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["enabled", "disabled"]
+          },
+          "budget_tokens": {
+            "type": "number",
+            "minValue": 0,
+            "maxValue": 24576
+          }
+        },
+        "defaultValue": null,
+        "skipValues": [null]
+      }
+    ],
+    "type": { "primary": "chat", "supported": ["image", "audio", "tools"] }
+  },
   "anthropic.claude-opus-4-6": {
     "params": [
       {
@@ -2534,6 +2648,62 @@
     ],
     "type": { "primary": "chat", "supported": ["image", "pdf", "doc", "tools", "audio"] }
   },
+  "gemini-3.8-flash-cyber": {
+    "params": [
+      { "key": "max_tokens", "maxValue": 65536 },
+      {
+        "key": "response_format",
+        "defaultValue": null,
+        "options": [
+          {
+            "value": null,
+            "name": "Text"
+          },
+          {
+            "value": "json_object",
+            "name": "JSON Object",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string", "value": "json_object" }
+              }
+            }
+          },
+          {
+            "value": "json_schema",
+            "name": "JSON Schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string", "value": "json_schema" },
+                "json_schema": { "type": "object" }
+              }
+            },
+            "params": { "key": "json_schema", "defaultValue": null, "type": "json", "skipValues": [null] }
+          }
+        ],
+        "skipValues": [null],
+        "type": "string"
+      },
+      {
+        "key": "thinking",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["enabled"]
+          },
+          "budget_tokens": {
+            "type": "number",
+            "minValue": 128,
+            "maxValue": 32768
+          }
+        },
+        "defaultValue": null,
+        "skipValues": [null]
+      }
+    ],
+    "type": { "primary": "chat", "supported": ["image", "pdf", "doc", "tools", "audio"] }
+  },
   "gemini-4-argon": {
     "params": [
       { "key": "max_tokens", "maxValue": 65536 },
@@ -2739,6 +2909,110 @@
     "type": { "primary": "chat", "supported": ["image", "pdf", "doc", "tools", "audio"] },
     "removeParams": ["temperature", "top_p", "top_k"]
   },
+  "gemini-4-neon-cyber": {
+    "params": [
+      { "key": "max_tokens", "maxValue": 65536 },
+      {
+        "key": "response_format",
+        "defaultValue": null,
+        "options": [
+          {
+            "value": null,
+            "name": "Text"
+          },
+          {
+            "value": "json_object",
+            "name": "JSON Object",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string", "value": "json_object" }
+              }
+            }
+          },
+          {
+            "value": "json_schema",
+            "name": "JSON Schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string", "value": "json_schema" },
+                "json_schema": { "type": "object" }
+              }
+            },
+            "params": { "key": "json_schema", "defaultValue": null, "type": "json", "skipValues": [null] }
+          }
+        ],
+        "skipValues": [null],
+        "type": "string"
+      },
+      {
+        "key": "reasoning_effort",
+        "defaultValue": "high",
+        "options": [
+          { "value": "low", "name": "Low" },
+          { "value": "medium", "name": "Medium" },
+          { "value": "high", "name": "High" },
+          { "value": "xhigh", "name": "XHigh" }
+        ],
+        "type": "string"
+      }
+    ],
+    "type": { "primary": "chat", "supported": ["image", "pdf", "doc", "tools", "audio"] },
+    "removeParams": ["temperature", "top_p", "top_k"]
+  },
+  "gemini-4-carbon-cyber-permissive": {
+    "params": [
+      { "key": "max_tokens", "maxValue": 65536 },
+      {
+        "key": "response_format",
+        "defaultValue": null,
+        "options": [
+          {
+            "value": null,
+            "name": "Text"
+          },
+          {
+            "value": "json_object",
+            "name": "JSON Object",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string", "value": "json_object" }
+              }
+            }
+          },
+          {
+            "value": "json_schema",
+            "name": "JSON Schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": { "type": "string", "value": "json_schema" },
+                "json_schema": { "type": "object" }
+              }
+            },
+            "params": { "key": "json_schema", "defaultValue": null, "type": "json", "skipValues": [null] }
+          }
+        ],
+        "skipValues": [null],
+        "type": "string"
+      },
+      {
+        "key": "reasoning_effort",
+        "defaultValue": "high",
+        "options": [
+          { "value": "low", "name": "Low" },
+          { "value": "medium", "name": "Medium" },
+          { "value": "high", "name": "High" },
+          { "value": "xhigh", "name": "XHigh" }
+        ],
+        "type": "string"
+      }
+    ],
+    "type": { "primary": "chat", "supported": ["image", "pdf", "doc", "tools", "audio"] },
+    "removeParams": ["temperature", "top_p", "top_k"]
+  },
   "gemini-3.1-pro-preview-customtools": {
     "params": [
       { "key": "max_tokens", "maxValue": 65536 },
@@ -2856,6 +3130,12 @@
       "supported": ["tools"]
     }
   },
+  "gpt-oss-20b-maas": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    }
+  },
   "llama-3.3-70b-instruct-maas": {
     "type": {
       "primary": "chat",
@@ -2863,6 +3143,12 @@
     }
   },
   "llama-4-maverick-17b-128e-instruct-maas": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    }
+  },
+  "llama-4-scout-17b-16e-instruct-maas": {
     "type": {
       "primary": "chat",
       "supported": ["tools", "image"]
@@ -2904,6 +3190,18 @@
     }
   },
   "deepseek-v3.2-maas": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    }
+  },
+  "deepseek-v4.1-flash-1017-maas": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    }
+  },
+  "deepseek-v4.1-flash-maas": {
     "type": {
       "primary": "chat",
       "supported": ["tools"]
@@ -3027,7 +3325,37 @@
       "supported": ["image", "tools"]
     }
   },
+  "grok-4.1-fast-non-reasoning": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image", "tools"]
+    }
+  },
+  "grok-4.1-fast-reasoning": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image", "tools"]
+    }
+  },
+  "grok-4.20-non-reasoning": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image", "tools"]
+    }
+  },
+  "grok-4.20-reasoning": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image", "tools"]
+    }
+  },
   "grok-4.6": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image", "tools"]
+    }
+  },
+  "grok-4.7": {
     "type": {
       "primary": "chat",
       "supported": ["image", "tools"]
@@ -3037,6 +3365,18 @@
     "type": { "primary": "chat", "supported": ["image", "pdf", "doc", "tools"] }
   },
   "gemini-robotics-er-2-streaming-preview": {
+    "type": { "primary": "chat", "supported": ["image", "pdf", "doc", "tools"] }
+  },
+  "gemini-3.8-live": {
+    "type": { "primary": "chat", "supported": ["image", "pdf", "doc", "tools"] }
+  },
+  "gemini-3.5-transcribe-live": {
+    "type": { "primary": "chat", "supported": ["image", "pdf", "doc", "tools"] }
+  },
+  "gemini-3.5-transcribe": {
+    "type": { "primary": "chat", "supported": ["image", "pdf", "doc", "tools"] }
+  },
+  "gemini-3.5-live-translate": {
     "type": { "primary": "chat", "supported": ["image", "pdf", "doc", "tools"] }
   }
 }
