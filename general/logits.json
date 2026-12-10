@@ -1,0 +1,94 @@
+{
+  "name": "logits",
+  "description": "Logits is an inference API provider with an OpenAI-compatible Chat Completions API.",
+  "default": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "defaultValue": 4096,
+        "minValue": 1,
+        "maxValue": 393216
+      },
+      {
+        "key": "temperature",
+        "defaultValue": 1,
+        "minValue": 0,
+        "maxValue": 2
+      },
+      {
+        "key": "top_p",
+        "defaultValue": 1,
+        "minValue": 0,
+        "maxValue": 1
+      },
+      {
+        "key": "stop",
+        "defaultValue": null,
+        "type": "array-of-strings",
+        "skipValues": [null, []]
+      },
+      {
+        "key": "stream",
+        "defaultValue": true,
+        "type": "boolean"
+      }
+    ],
+    "messages": {
+      "options": ["system", "user", "assistant", "tool"]
+    },
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    }
+  },
+  "deepseek/deepseek-v4.1-flash": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 393216
+      }
+    ]
+  },
+  "logits/deepseek-v4.1-flash-abliterated": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 393216
+      }
+    ]
+  },
+  "moonshotai/kimi-k3.1-pro": {
+    "removeParams": ["temperature"],
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 1048576
+      }
+    ]
+  },
+  "logits/kimi-k3.1-pro-abliterated": {
+    "removeParams": ["temperature"],
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 1048576
+      }
+    ]
+  }
+}
