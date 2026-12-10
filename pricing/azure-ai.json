@@ -1659,6 +1659,42 @@
       }
     }
   },
+  "Phi-4-reasoning": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0000125
+        },
+        "response_token": {
+          "price": 0.00005
+        },
+        "cache_write_input_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0
+        }
+      }
+    }
+  },
+  "Phi-4-mini-reasoning": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0000075
+        },
+        "response_token": {
+          "price": 0.00003
+        },
+        "cache_write_input_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0
+        }
+      }
+    }
+  },
   "phi35-mini-instruct": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -2134,6 +2170,43 @@
           "default": {
             "default": {
               "price": 8
+            }
+          }
+        }
+      },
+      "calculate": {
+        "request": {
+          "operation": "multiply",
+          "operands": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "input_tokens"
+            }
+          ]
+        },
+        "response": {
+          "operation": "multiply",
+          "operands": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "rates.image"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "FLUX-1.1-pro": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "image": {
+          "default": {
+            "default": {
+              "price": 4
             }
           }
         }
@@ -3953,6 +4026,21 @@
       }
     }
   },
+  "Mistral-Large-4": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00007
+        },
+        "response_token": {
+          "price": 0.00021
+        },
+        "cache_read_input_token": {
+          "price": 0.000007
+        }
+      }
+    }
+  },
   "claude-opus-4-6": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -4896,6 +4984,74 @@
       }
     }
   },
+  "MAI-Image-2.6": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0005
+        },
+        "response_token": {
+          "price": 0.0038
+        },
+        "additional_units": {
+          "input_image": {
+            "price": 0.0008
+          }
+        }
+      }
+    }
+  },
+  "MAI-Image-2.6-Flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000175
+        },
+        "response_token": {
+          "price": 0.0019
+        },
+        "additional_units": {
+          "input_image": {
+            "price": 0.00025
+          }
+        }
+      }
+    }
+  },
+  "MAI-Image-2.7": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0005
+        },
+        "response_token": {
+          "price": 0.0034
+        },
+        "additional_units": {
+          "input_image": {
+            "price": 0.0008
+          }
+        }
+      }
+    }
+  },
+  "MAI-Image-2.7-Flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000175
+        },
+        "response_token": {
+          "price": 0.001
+        },
+        "additional_units": {
+          "input_image": {
+            "price": 0.00025
+          }
+        }
+      }
+    }
+  },
   "MAI-Thinking-1": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -4907,6 +5063,48 @@
         },
         "cache_read_input_token": {
           "price": 0.00002
+        }
+      }
+    }
+  },
+  "MAI-Code-2-Flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000005
+        },
+        "response_token": {
+          "price": 0.000025
+        },
+        "cache_read_input_token": {
+          "price": 0.0000005
+        }
+      }
+    }
+  },
+  "MAI-Cyber-1-Flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00006
+        },
+        "response_token": {
+          "price": 0.00035
+        },
+        "cache_read_input_token": {
+          "price": 0.000006
+        }
+      }
+    }
+  },
+  "MAI-DS-R1": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000135
+        },
+        "response_token": {
+          "price": 0.00054
         }
       }
     }
@@ -7214,6 +7412,42 @@
       }
     }
   },
+  "Kimi-K3.1": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.001
+        },
+        "cache_write_input_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0.00002
+        }
+      }
+    }
+  },
+  "Kimi-K3.1-Pro": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00023
+        },
+        "response_token": {
+          "price": 0.00115
+        },
+        "cache_write_input_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0.000023
+        }
+      }
+    }
+  },
   "mistral-medium-3-5": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -7303,6 +7537,66 @@
         },
         "cache_read_input_token": {
           "price": 0.000015
+        }
+      }
+    }
+  },
+  "GLM-5.3": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00014
+        },
+        "response_token": {
+          "price": 0.00044
+        },
+        "cache_read_input_token": {
+          "price": 0.000014
+        }
+      }
+    }
+  },
+  "GLM-5.3-Flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000015
+        },
+        "response_token": {
+          "price": 0.00005
+        },
+        "cache_read_input_token": {
+          "price": 0.000003
+        }
+      }
+    }
+  },
+  "glm-5.3": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00014
+        },
+        "response_token": {
+          "price": 0.00044
+        },
+        "cache_read_input_token": {
+          "price": 0.000014
+        }
+      }
+    }
+  },
+  "glm-5.3-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000015
+        },
+        "response_token": {
+          "price": 0.00005
+        },
+        "cache_read_input_token": {
+          "price": 0.000003
         }
       }
     }
@@ -8376,6 +8670,42 @@
       }
     }
   },
+  "phi-4-reasoning": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0000125
+        },
+        "response_token": {
+          "price": 0.00005
+        },
+        "cache_write_input_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0
+        }
+      }
+    }
+  },
+  "phi-4-mini-reasoning": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0000075
+        },
+        "response_token": {
+          "price": 0.00003
+        },
+        "cache_write_input_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0
+        }
+      }
+    }
+  },
   "phi-3.5-mini-instruct": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -8719,6 +9049,43 @@
       }
     }
   },
+  "flux-1.1-pro": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "image": {
+          "default": {
+            "default": {
+              "price": 4
+            }
+          }
+        }
+      },
+      "calculate": {
+        "request": {
+          "operation": "multiply",
+          "operands": [
+            {
+              "value": "0"
+            },
+            {
+              "value": "input_tokens"
+            }
+          ]
+        },
+        "response": {
+          "operation": "multiply",
+          "operands": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "rates.image"
+            }
+          ]
+        }
+      }
+    }
+  },
   "stable-image-ultra": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -8801,6 +9168,21 @@
         },
         "response_token": {
           "price": 0.00015
+        }
+      }
+    }
+  },
+  "mistral-large-4": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00007
+        },
+        "response_token": {
+          "price": 0.00021
+        },
+        "cache_read_input_token": {
+          "price": 0.000007
         }
       }
     }
@@ -8941,6 +9323,74 @@
       }
     }
   },
+  "mai-image-2.6": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0005
+        },
+        "response_token": {
+          "price": 0.0038
+        },
+        "additional_units": {
+          "input_image": {
+            "price": 0.0008
+          }
+        }
+      }
+    }
+  },
+  "mai-image-2.6-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000175
+        },
+        "response_token": {
+          "price": 0.0019
+        },
+        "additional_units": {
+          "input_image": {
+            "price": 0.00025
+          }
+        }
+      }
+    }
+  },
+  "mai-image-2.7": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0005
+        },
+        "response_token": {
+          "price": 0.0034
+        },
+        "additional_units": {
+          "input_image": {
+            "price": 0.0008
+          }
+        }
+      }
+    }
+  },
+  "mai-image-2.7-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000175
+        },
+        "response_token": {
+          "price": 0.001
+        },
+        "additional_units": {
+          "input_image": {
+            "price": 0.00025
+          }
+        }
+      }
+    }
+  },
   "mai-thinking-1": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -8952,6 +9402,48 @@
         },
         "cache_read_input_token": {
           "price": 0.00002
+        }
+      }
+    }
+  },
+  "mai-code-2-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000005
+        },
+        "response_token": {
+          "price": 0.000025
+        },
+        "cache_read_input_token": {
+          "price": 0.0000005
+        }
+      }
+    }
+  },
+  "mai-cyber-1-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00006
+        },
+        "response_token": {
+          "price": 0.00035
+        },
+        "cache_read_input_token": {
+          "price": 0.000006
+        }
+      }
+    }
+  },
+  "mai-ds-r1": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000135
+        },
+        "response_token": {
+          "price": 0.00054
         }
       }
     }
@@ -8974,6 +9466,42 @@
       }
     }
   },
+  "kimi-k3.1": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.001
+        },
+        "cache_write_input_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0.00002
+        }
+      }
+    }
+  },
+  "kimi-k3.1-pro": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00023
+        },
+        "response_token": {
+          "price": 0.00115
+        },
+        "cache_write_input_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0.000023
+        }
+      }
+    }
+  },
   "microsoft-decision-1": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -8982,11 +9510,35 @@
       }
     }
   },
+  "microsoft-decision-1.1": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0000042
+        },
+        "response_token": {
+          "price": 0
+        }
+      }
+    }
+  },
   "cohere-command-a": {
     "pricing_config": {
       "pay_as_you_go": {
         "request_token": { "price": 0.00025 },
         "response_token": { "price": 0.001 }
+      }
+    }
+  },
+  "cohere-command-a-plus": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00008
+        },
+        "response_token": {
+          "price": 0.00032
+        }
       }
     }
   },

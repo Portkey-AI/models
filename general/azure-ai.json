@@ -2969,6 +2969,11 @@
       "primary": "chat"
     }
   },
+  "cohere-command-a-plus": {
+    "type": {
+      "primary": "chat"
+    }
+  },
   "embed-v-4-0": {
     "type": {
       "primary": "text"
@@ -3028,6 +3033,16 @@
     }
   },
   "MAI-Thinking-1": {
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "MAI-Cyber-1-Flash": {
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "MAI-Code-2-Flash": {
     "type": {
       "primary": "chat"
     }
@@ -3094,6 +3109,12 @@
     }
   },
   "Stable-Diffusion-3.5-Large": {
+    "type": {
+      "primary": "image"
+    },
+    "disablePlayground": true
+  },
+  "FLUX-1.1-pro": {
     "type": {
       "primary": "image"
     },
@@ -3890,6 +3911,11 @@
       "primary": "chat"
     }
   },
+  "Mistral-Large-4": {
+    "type": {
+      "primary": "chat"
+    }
+  },
   "gpt-4o-transcribe-diarize": {
     "type": {
       "primary": "audio"
@@ -4631,6 +4657,54 @@
       "supported": ["tools"]
     }
   },
+  "glm-5.3-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 32768
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    }
+  },
+  "glm-5.3": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 32768
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    }
+  },
+  "GLM-5.3-Flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 32768
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    }
+  },
+  "GLM-5.3": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 32768
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    }
+  },
   "accounts/fireworks/models/kimi-k2p5": {
     "params": [
       {
@@ -5023,7 +5097,59 @@
     },
     "disablePlayground": true
   },
+  "MAI-Image-2.7": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "image",
+      "supported": ["image"]
+    },
+    "disablePlayground": true
+  },
+  "MAI-Image-2.6": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "image",
+      "supported": ["image"]
+    },
+    "disablePlayground": true
+  },
   "MAI-Image-2.5-Flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "image",
+      "supported": ["image"]
+    },
+    "disablePlayground": true
+  },
+  "MAI-Image-2.7-Flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "image",
+      "supported": ["image"]
+    },
+    "disablePlayground": true
+  },
+  "MAI-Image-2.6-Flash": {
     "params": [
       {
         "key": "max_tokens",
@@ -6784,6 +6910,28 @@
       "primary": "chat"
     }
   },
+  "Kimi-K3.1-Pro": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 1048576
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "Kimi-K3.1": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 1048576
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
   "gpt-6.2-astra": {
     "removeParams": ["max_tokens"],
     "params": [
@@ -7308,6 +7456,16 @@
       "primary": "chat"
     }
   },
+  "mai-cyber-1-flash": {
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "mai-code-2-flash": {
+    "type": {
+      "primary": "chat"
+    }
+  },
   "phi-4-mini-reasoning": {
     "type": {
       "primary": "chat"
@@ -7344,6 +7502,12 @@
     }
   },
   "stable-diffusion-3.5-large": {
+    "type": {
+      "primary": "image"
+    },
+    "disablePlayground": true
+  },
+  "flux-1.1-pro": {
     "type": {
       "primary": "image"
     },
@@ -7417,6 +7581,11 @@
     }
   },
   "mistral-large-3": {
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "mistral-large-4": {
     "type": {
       "primary": "chat"
     }
@@ -7559,7 +7728,59 @@
     },
     "disablePlayground": true
   },
+  "mai-image-2.7": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "image",
+      "supported": ["image"]
+    },
+    "disablePlayground": true
+  },
+  "mai-image-2.6": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "image",
+      "supported": ["image"]
+    },
+    "disablePlayground": true
+  },
   "mai-image-2.5-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "image",
+      "supported": ["image"]
+    },
+    "disablePlayground": true
+  },
+  "mai-image-2.7-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "image",
+      "supported": ["image"]
+    },
+    "disablePlayground": true
+  },
+  "mai-image-2.6-flash": {
     "params": [
       {
         "key": "max_tokens",
@@ -7591,8 +7812,36 @@
       "primary": "chat"
     }
   },
+  "kimi-k3.1-pro": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 1048576
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "kimi-k3.1": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 1048576
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
   "microsoft-decision-1": {
     "type": { "primary": "decision" },
+    "disablePlayground": true
+  },
+  "microsoft-decision-1.1": {
+    "type": {
+      "primary": "decision"
+    },
     "disablePlayground": true
   },
   "grok-4.7-global": {
