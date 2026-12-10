@@ -2100,6 +2100,10 @@
     "disablePlayground": true,
     "type": { "primary": "text" }
   },
+  "gpt-transcribe": {
+    "disablePlayground": true,
+    "type": { "primary": "text" }
+  },
   "gpt-5.1": {
     "removeParams": ["temperature", "top_p", "n", "presence_penalty", "frequency_penalty", "logit_bias", "max_tokens"],
     "params": [
@@ -2606,6 +2610,12 @@
     }
   },
   "gpt-realtime-2.1": {
+    "disablePlayground": true,
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "gpt-realtime-2.1-mini": {
     "disablePlayground": true,
     "type": {
       "primary": "chat"
@@ -3607,9 +3617,7 @@
     }
   },
   "gpt-6.2-astra": {
-    "removeParams": [
-      "max_tokens"
-    ],
+    "removeParams": ["max_tokens"],
     "params": [
       {
         "key": "max_completion_tokens",
@@ -3657,36 +3665,21 @@
               "key": "json_schema",
               "defaultValue": null,
               "type": "json",
-              "skipValues": [
-                null
-              ]
+              "skipValues": [null]
             }
           }
         ],
-        "skipValues": [
-          null
-        ],
+        "skipValues": [null],
         "type": "string"
       }
     ],
     "type": {
       "primary": "chat",
-      "supported": [
-        "tools",
-        "image"
-      ]
+      "supported": ["tools", "image"]
     }
   },
   "gpt-6.2-sol": {
-    "removeParams": [
-      "temperature",
-      "top_p",
-      "n",
-      "presence_penalty",
-      "frequency_penalty",
-      "logit_bias",
-      "max_tokens"
-    ],
+    "removeParams": ["temperature", "top_p", "n", "presence_penalty", "frequency_penalty", "logit_bias", "max_tokens"],
     "params": [
       {
         "key": "max_completion_tokens",
@@ -3734,28 +3727,18 @@
               "key": "json_schema",
               "defaultValue": null,
               "type": "json",
-              "skipValues": [
-                null
-              ]
+              "skipValues": [null]
             }
           }
         ],
-        "skipValues": [
-          null
-        ],
+        "skipValues": [null],
         "type": "string"
       }
     ],
     "type": {
       "primary": "responses",
-      "supported": [
-        "tools",
-        "image",
-        "chat"
-      ],
-      "unsupported": [
-        "messages"
-      ]
+      "supported": ["tools", "image", "chat"],
+      "unsupported": ["messages"]
     }
   }
 }
