@@ -65,6 +65,18 @@
       }
     ]
   },
+  "anthropic/claude-fable-5-2": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 128000
+      }
+    ]
+  },
   "anthropic/claude-haiku-4-5": {
     "type": {
       "primary": "chat",
@@ -209,6 +221,42 @@
       }
     ]
   },
+  "deepseek/deepseek-v4.1-flash-1017": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 393216
+      }
+    ]
+  },
+  "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 393216
+      }
+    ]
+  },
+  "deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 393216
+      }
+    ]
+  },
   "google/gemini-2.5-flash": {
     "type": {
       "primary": "chat",
@@ -275,6 +323,24 @@
       "supported": ["image"]
     }
   },
+  "google/gemini-4-carbon": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image"]
+    }
+  },
+  "google/gemini-4-hydrogen": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image"]
+    }
+  },
+  "google/gemini-4-neon": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image"]
+    }
+  },
   "moonshotai/kimi-k2.6": {
     "type": {
       "primary": "chat",
@@ -288,6 +354,18 @@
     ]
   },
   "moonshotai/kimi-k3": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65535
+      }
+    ]
+  },
+  "moonshotai/kimi-k3.1-pro": {
     "type": {
       "primary": "chat",
       "supported": ["tools", "image"]
@@ -467,6 +545,18 @@
       }
     ]
   },
+  "openai/gpt-5.6-terra": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 128000
+      }
+    ]
+  },
   "openai/gpt-6-astra": {
     "type": {
       "primary": "chat",
@@ -515,6 +605,30 @@
       }
     ]
   },
+  "openai/gpt-6.2-astra": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 128000
+      }
+    ]
+  },
+  "openai/gpt-6.2-sol": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 128000
+      }
+    ]
+  },
   "openai/o3": {
     "type": {
       "primary": "chat",
@@ -551,10 +665,22 @@
       }
     ]
   },
+  "openai/privacy-filter": {
+    "type": {
+      "primary": "text"
+    },
+    "disablePlayground": true
+  },
   "Qwen/Qwen3-Embedding-0.6B": {
     "type": {
       "primary": "embedding"
     }
+  },
+  "Qwen/Qwen3-Reranker-0.6B": {
+    "type": {
+      "primary": "rerank"
+    },
+    "disablePlayground": true
   },
   "Qwen/Qwen3-VL-30B-A3B-Instruct": {
     "type": {
@@ -610,6 +736,18 @@
       }
     ]
   },
+  "Qwen/Qwen3.8-27B-abliterated": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ]
+  },
   "x-ai/grok-4.6": {
     "type": {
       "primary": "chat",
@@ -645,5 +783,35 @@
         "maxValue": 1048576
       }
     ]
+  },
+  "z-ai/glm-5.3": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 1048576
+      }
+    ]
+  },
+  "levanto/sage2": {
+    "type": {
+      "primary": "decision"
+    },
+    "disablePlayground": true
+  },
+  "levanto/sage-2": {
+    "type": {
+      "primary": "decision"
+    },
+    "disablePlayground": true
+  },
+  "typesafe/jev-1.13": {
+    "type": {
+      "primary": "decision"
+    },
+    "disablePlayground": true
   }
 }
