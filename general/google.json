@@ -38,7 +38,6 @@
     "messages": { "options": ["user", "assistant"] },
     "type": { "primary": "chat", "supported": ["mime_type"] }
   },
-
   "gemini-pro-vision": {
     "params": [{ "key": "max_tokens", "maxValue": 4096 }],
     "type": { "primary": "chat", "supported": ["image", "tools"] }
@@ -1261,6 +1260,66 @@
     "type": { "primary": "audio" },
     "disablePlayground": true
   },
+  "gemini-3.1-flash-tts-preview": {
+    "type": {
+      "primary": "audio"
+    },
+    "disablePlayground": true
+  },
+  "gemini-3.5-transcribe": {
+    "type": {
+      "primary": "audio"
+    },
+    "disablePlayground": true
+  },
+  "gemini-3.5-transcribe-live": {
+    "type": {
+      "primary": "audio"
+    },
+    "disablePlayground": true
+  },
+  "gemini-transcribe-1": {
+    "type": {
+      "primary": "audio"
+    },
+    "disablePlayground": true
+  },
+  "gemini-transcribe-live-1": {
+    "type": {
+      "primary": "audio"
+    },
+    "disablePlayground": true
+  },
+  "gemini-3.5-live-translate-preview": {
+    "type": {
+      "primary": "audio"
+    },
+    "disablePlayground": true
+  },
+  "gemini-4-live-translate": {
+    "type": {
+      "primary": "audio"
+    },
+    "disablePlayground": true
+  },
+  "lyria-3.5": {
+    "type": {
+      "primary": "audio"
+    },
+    "disablePlayground": true
+  },
+  "lyria-3-clip-preview": {
+    "type": {
+      "primary": "audio"
+    },
+    "disablePlayground": true
+  },
+  "lyria-3-pro-preview": {
+    "type": {
+      "primary": "audio"
+    },
+    "disablePlayground": true
+  },
   "imagen-4.0-fast-generate-001": {
     "disablePlayground": true,
     "type": { "primary": "text" }
@@ -1640,6 +1699,82 @@
       }
     ],
     "type": { "primary": "chat", "supported": ["image", "audio", "tools"] }
+  },
+  "gemini-omni-1.2-flash": {
+    "name": "gemini-omni-1.2-flash",
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 57920
+      },
+      {
+        "key": "response_format",
+        "defaultValue": null,
+        "options": [
+          {
+            "value": null,
+            "name": "Text"
+          },
+          {
+            "value": "json_object",
+            "name": "JSON Object",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "value": "json_object"
+                }
+              }
+            }
+          },
+          {
+            "value": "json_schema",
+            "name": "JSON Schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "value": "json_schema"
+                },
+                "json_schema": {
+                  "type": "object"
+                }
+              }
+            },
+            "params": {
+              "key": "json_schema",
+              "defaultValue": null,
+              "type": "json",
+              "skipValues": [null]
+            }
+          }
+        ],
+        "skipValues": [null],
+        "type": "string"
+      },
+      {
+        "key": "thinking",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["enabled", "disabled"]
+          },
+          "budget_tokens": {
+            "type": "number",
+            "minValue": 0,
+            "maxValue": 24576
+          }
+        },
+        "defaultValue": null,
+        "skipValues": [null]
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": ["image", "audio", "tools"]
+    }
   },
   "gemini-3.1-pro-preview": {
     "params": [
@@ -2278,6 +2413,12 @@
     "type": { "primary": "image" },
     "disablePlayground": true
   },
+  "gemini-nano-banana-2.1": {
+    "type": {
+      "primary": "image"
+    },
+    "disablePlayground": true
+  },
   "veo-3.1-generate-preview": {
     "type": {
       "primary": "video"
@@ -2335,6 +2476,12 @@
   },
   "gemini-embedding-2": {
     "type": { "primary": "embedding" },
+    "disablePlayground": true
+  },
+  "gemini-decision-1": {
+    "type": {
+      "primary": "decision"
+    },
     "disablePlayground": true
   },
   "gemini-robotics-er-1.5-preview": {
