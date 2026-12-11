@@ -8004,6 +8004,18 @@
       }
     ]
   },
+  "upstage/solar-mini-4-5": {
+    "type": {
+      "primary": "chat",
+      "supported": ["tools"]
+    },
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 131072
+      }
+    ]
+  },
   "cohere/command-a-plus": {
     "type": {
       "primary": "chat",
@@ -8934,5 +8946,399 @@
         "maxValue": 131072
       }
     ]
+  },
+  "google/gemini-nano-banana-3": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 65536 }]
+  },
+  "meta/muse-ember-1.1:free": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 524288 }]
+  },
+  "qwen/qwen4-35b-a3b": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 65536 }]
+  },
+  "qwen/qwen4-35b-a3b:tee": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 65536 }]
+  },
+  "minimax/minimax-m4": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 524288 }]
+  },
+  "~recursive/flint-latest:free": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 235929 }]
+  },
+  "recursive/flint-v1.1:free": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 235929 }]
+  },
+  "z-ai/glm-5.4": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "amazon/ergo-1.0:tee": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "scaledown/toolcall:free": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 900000 }]
+  },
+  "~google/gemini-hydrogen-latest": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "~google/gemini-carbon-latest": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "~google/gemini-neon-latest": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 65536 }]
+  },
+  "~moonshotai/kimi-pro-latest": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "stepfun/step-5": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "inclusionai/lingsante-3.1-air-vl": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 32768 }]
+  },
+  "inclusionai/ling-3.2-air": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 32768 }]
+  },
+  "upstage/solar-pro-4-contributor": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "xiaomi/mimo-v2.6-flash-mopd": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 32768 }]
+  },
+  "thinkingmachines/inkling-2-mini": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 65536 }]
+  },
+  "thinkingmachines/inkling-2-mini:tee": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 65536 }]
+  },
+  "radixark/daisyrose-27b": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 235929 }]
+  },
+  "mistralai/pixtral-large-2502": {
+    "type": { "primary": "chat", "supported": ["image"] },
+    "params": [{ "key": "max_tokens", "maxValue": 102400 }]
+  },
+  "google/gemini-4-neon": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "google/gemini-4-neon:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "openai/gpt-6.2-astra-pro": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "openai/gpt-6.2-astra-pro:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "openai/gpt-6.2-astra": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "openai/gpt-6.2-astra:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "openai/gpt-6.2-sol-pro": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "openai/gpt-6.2-sol-pro:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "openai/gpt-6.2-sol": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "openai/gpt-6.2-sol:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "tencent/hy4-flash": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 65536 }]
+  },
+  "qwen/qwen4-max": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "inclusionai/ling-3.2-flash": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 235929 }]
+  },
+  "google/gemini-4-hydrogen": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "google/gemini-4-hydrogen:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "baidu/ernie-5.5-flash-preview": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 921600 }]
+  },
+  "baidu/ernie-light-dt-1.0-intl": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "google/gemini-4-carbon": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "google/gemini-4-carbon:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "meta/muse-ember": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "anthropic/claude-mythos-5.2": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "liquid/lfm-3-1.7b": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 8192 }]
+  },
+  "liquid/lfm-3-1.7b:free": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 8192 }]
+  },
+  "google/gemini-omni-1.2-flash": {
+    "type": { "primary": "chat", "supported": ["image"] },
+    "params": [{ "key": "max_tokens", "maxValue": 65536 }]
+  },
+  "kt/midm-k-3.0-pro": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 235615 }]
+  },
+  "google/gemini-omni-1.1-flash": {
+    "type": { "primary": "chat", "supported": ["image"] },
+    "params": [{ "key": "max_tokens", "maxValue": 65536 }]
+  },
+  "ricursiveai/ripple-65b-preview": {
+    "type": { "primary": "chat", "supported": [] },
+    "params": [{ "key": "max_tokens", "maxValue": 117964 }]
+  },
+  "tencent/hy4": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "motif-technologies/motif-3": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 235929 }]
+  },
+  "z-ai/glm-5.3-flashx-legal": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "openai/gpt-5.6-cyber": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "anthropic/claude-mythos-5": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "anthropic/claude-mythos-5.1": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "particle-ai/particle-1": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "openai/gpt-6.1-terra-pro:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "openai/gpt-6.1-terra:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "moonshotai/kimi-k3.1-pro": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 693000 }]
+  },
+  "moonshotai/kimi-k3.1-pro:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "deepseek/deepseek-v4.1-flash-1017": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "deepseek/deepseek-v4.1-flash-1017:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "deepseek/deepseek-v4.1-flash-1017:tee": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "elorian/glimpse": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 256000 }]
+  },
+  "prism-ml/ternary-bonsai-2-9b": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 65536 }]
+  },
+  "meta/muse-spark-open": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "nvidia/nemotron-3.5-super-vl": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "nvidia/nemotron-3.5-super-vl:free": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "liquid/lfm-2.5-24b-a2b": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 8192 }]
+  },
+  "google/gemini-4-argon": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "google/gemini-4-argon:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "scaledown/summarize": {
+    "type": { "primary": "chat", "supported": ["image"] },
+    "params": [{ "key": "max_tokens", "maxValue": 4000 }]
+  },
+  "scaledown/extract": {
+    "type": { "primary": "chat", "supported": ["image"] },
+    "params": [{ "key": "max_tokens", "maxValue": 900000 }]
+  },
+  "meta/muse-wonder": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "google/gemini-nano-banana-2.1": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 58982 }]
+  },
+  "google/gemini-nano-banana-2.1:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 58982 }]
+  },
+  "mistralai/mistral-large-4-0": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 262144 }]
+  },
+  "openai/gpt-6.1-sol-pro:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "openai/gpt-6.1-sol:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 128000 }]
+  },
+  "x-ai/grok-4.7:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 450000 }]
+  },
+  "~deepseek/deepseek-flash-latest:tee": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943718 }]
+  },
+  "qwen/qwen3.8-max-0902:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "~z-ai/glm-flash-latest:tee": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943717 }]
+  },
+  "z-ai/glm-5.3-flash:tee": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 943717 }]
+  },
+  "qwen/qwen3.8-27b:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "qwen/qwen3.8-27b:tee": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "x-ai/grok-4.6:batch": { "type": { "primary": "chat", "supported": ["image", "tools"] } },
+  "meta/muse-glimmer-30b:batch": { "type": { "primary": "chat", "supported": ["image", "tools"] } },
+  "deepseek/deepseek-v4-flash-0731:batch": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 393216 }]
+  },
+  "thinkingmachines/inkling-small:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 262144 }]
+  },
+  "google/gemini-3.1-flash-lite-image:batch": {
+    "type": { "primary": "chat", "supported": ["image"] },
+    "params": [{ "key": "max_tokens", "maxValue": 66000 }]
+  },
+  "qwen/qwen3.7-plus:batch": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "qwen/qwen3.6-27b:tee": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "z-ai/glm-5.1:tee": {
+    "type": { "primary": "chat", "supported": ["tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 65535 }]
+  },
+  "google/gemma-4-26b-a4b-it:tee": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 262144 }]
+  },
+  "google/gemma-4-31b-it:tee": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "qwen/qwen3.5-27b:tee": {
+    "type": { "primary": "chat", "supported": ["image", "tools"] },
+    "params": [{ "key": "max_tokens", "maxValue": 65536 }]
+  },
+  "morph/morph-v3-large:batch": {
+    "type": { "primary": "chat", "supported": [] },
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }]
+  },
+  "morph/morph-v3-fast:batch": {
+    "type": { "primary": "chat", "supported": [] },
+    "params": [{ "key": "max_tokens", "maxValue": 38000 }]
   }
 }
