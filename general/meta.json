@@ -36,7 +36,11 @@
     "type": { "primary": "chat", "supported": ["tools", "image", "video"] }
   },
   "muse-ember-1.1": {
-    "params": [{ "key": "max_tokens", "maxValue": 1048576 }],
+    "params": [{ "key": "max_tokens", "maxValue": 524288 }],
+    "type": { "primary": "chat", "supported": ["tools", "image", "video"] }
+  },
+  "muse-ember-1.0": {
+    "params": [{ "key": "max_tokens", "maxValue": 524288 }],
     "type": { "primary": "chat", "supported": ["tools", "image", "video"] }
   }
 }
