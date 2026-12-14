@@ -76,6 +76,18 @@
       "supported": ["image"]
     }
   },
+  "jina-vlm": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image"]
+    }
+  },
+  "jina-ocr-v1": {
+    "type": {
+      "primary": "chat",
+      "supported": ["image"]
+    }
+  },
   "jina-clip-v2": {
     "type": {
       "primary": "chat",
@@ -89,6 +101,12 @@
     }
   },
   "jina-reranker-v3": {
+    "type": {
+      "primary": "rerank"
+    },
+    "disablePlayground": true
+  },
+  "jina-reranker-v3.5": {
     "type": {
       "primary": "rerank"
     },
@@ -137,6 +155,30 @@
     "disablePlayground": true
   },
   "jina-embeddings-v4": {
+    "type": {
+      "primary": "embedding"
+    },
+    "disablePlayground": true
+  },
+  "jina-embeddings-v5-text-small": {
+    "type": {
+      "primary": "embedding"
+    },
+    "disablePlayground": true
+  },
+  "jina-embeddings-v5-text-nano": {
+    "type": {
+      "primary": "embedding"
+    },
+    "disablePlayground": true
+  },
+  "jina-embeddings-v5-omni-small": {
+    "type": {
+      "primary": "embedding"
+    },
+    "disablePlayground": true
+  },
+  "jina-embeddings-v5-omni-nano": {
     "type": {
       "primary": "embedding"
     },
