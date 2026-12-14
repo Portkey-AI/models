@@ -18416,6 +18416,76 @@
       }
     }
   },
+  "global.openai.gpt-6.3-astra": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0008
+        },
+        "response_token": {
+          "price": 0.004
+        },
+        "cache_write_input_token": {
+          "price": 0.001
+        },
+        "cache_read_input_token": {
+          "price": 0.00004
+        }
+      }
+    },
+    "custom_pricing": {
+      "context_tier_map": {
+        "0": "lte-272k",
+        "272000": "gt-272k"
+      },
+      "regions": {
+        "default": {
+          "execution_modes": {
+            "standard": {
+              "context_tiers": {
+                "lte-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.0008
+                      },
+                      "response_token": {
+                        "price": 0.004
+                      },
+                      "cache_write_input_token": {
+                        "price": 0.001
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.00004
+                      }
+                    }
+                  }
+                },
+                "gt-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.0016
+                      },
+                      "response_token": {
+                        "price": 0.006
+                      },
+                      "cache_write_input_token": {
+                        "price": 0.002
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.00008
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
   "us.openai.gpt-6.2-astra": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -18515,6 +18585,76 @@
                       },
                       "cache_read_input_token": {
                         "price": 0.000264
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "us.openai.gpt-6.3-astra": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00088
+        },
+        "response_token": {
+          "price": 0.0044
+        },
+        "cache_write_input_token": {
+          "price": 0.0011
+        },
+        "cache_read_input_token": {
+          "price": 0.000044
+        }
+      }
+    },
+    "custom_pricing": {
+      "context_tier_map": {
+        "0": "lte-272k",
+        "272000": "gt-272k"
+      },
+      "regions": {
+        "default": {
+          "execution_modes": {
+            "standard": {
+              "context_tiers": {
+                "lte-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.00088
+                      },
+                      "response_token": {
+                        "price": 0.0044
+                      },
+                      "cache_write_input_token": {
+                        "price": 0.0011
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.000044
+                      }
+                    }
+                  }
+                },
+                "gt-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.00176
+                      },
+                      "response_token": {
+                        "price": 0.0066
+                      },
+                      "cache_write_input_token": {
+                        "price": 0.0022
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.000088
                       }
                     }
                   }
