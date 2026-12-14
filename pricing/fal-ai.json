@@ -245,7 +245,7 @@
   },
   "fal-ai/recraft/v4/pro/text-to-image": {
     "pricing_config": {
-      "pay_as_you_go": { "image": { "default": { "default": { "price": 4 } } } },
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 25 } } } },
       "calculate": {
         "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
         "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
@@ -255,7 +255,7 @@
   },
   "fal-ai/nano-banana-2": {
     "pricing_config": {
-      "pay_as_you_go": { "image": { "default": { "default": { "price": 3.98 } } } },
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 8 } } } },
       "calculate": {
         "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
         "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
@@ -588,5 +588,155 @@
   },
   "fal-ai/cohere-transcribe": {
     "pricing_config": { "pay_as_you_go": { "request_token": { "price": 0 }, "response_token": { "price": 0 } } }
+  },
+  "fal-ai/bytedance/seedream/v4/text-to-image": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 3 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "fal-ai/bytedance/seedream/v4.5/text-to-image": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 4 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "fal-ai/bytedance/seedream/v4.5/edit": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 4 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "fal-ai/nano-banana": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 3.98 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "fal-ai/nano-banana/edit": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 3.98 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "fal-ai/nano-banana-2/edit": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 8 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "bria/fibo-2/edit": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 4 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "blackforestlabs/flux-3/edit-image": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 4.8 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "fal-ai/bria/background/remove": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 1.8 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "fal-ai/flux-2-flex": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 5 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "fal-ai/flux-2": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 1.2 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "fal-ai/flux-2/flash": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 0.5 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "fal-ai/z-image/turbo": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 0.5 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "fal-ai/sana": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 0.1 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
+  },
+  "fal-ai/flux-lora": {
+    "pricing_config": {
+      "pay_as_you_go": { "image": { "default": { "default": { "price": 3.5 } } } },
+      "calculate": {
+        "request": { "operation": "multiply", "operands": [{ "value": "0" }, { "value": "input_tokens" }] },
+        "response": { "operation": "multiply", "operands": [{ "value": "1" }, { "value": "rates.image" }] }
+      },
+      "currency": "USD"
+    }
   }
 }
