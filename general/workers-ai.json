@@ -183,6 +183,33 @@
     "params": [{ "key": "max_tokens", "maxValue": 64000 }],
     "type": { "primary": "chat", "supported": ["image"] }
   },
+  "@cf/deepseek-ai/deepseek-v4-flash-0731": {
+    "params": [{ "key": "max_tokens", "maxValue": 1048576 }],
+    "type": { "primary": "chat", "supported": ["tools"] }
+  },
+  "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+    "params": [{ "key": "max_tokens", "maxValue": 1048576 }],
+    "type": { "primary": "chat", "supported": ["tools"] }
+  },
+  "@cf/qwen/qwen3.8-27b": {
+    "type": { "primary": "chat" }
+  },
+  "@cf/daily-co/phonellm-mini-alpha-2": {
+    "type": { "primary": "chat" }
+  },
+  "@cf/thinkingmachines/inkling-2-small": {
+    "type": { "primary": "chat" }
+  },
+  "@cf/google/embeddinggemma-2": {
+    "type": { "primary": "embedding" },
+    "disablePlayground": true
+  },
+  "@cf/cloudflare/clairic": {
+    "type": { "primary": "chat" }
+  },
+  "@cf/cloudflare/clairic-flash": {
+    "type": { "primary": "chat" }
+  },
   "openai/decisions": {
     "type": { "primary": "chat" }
   }
