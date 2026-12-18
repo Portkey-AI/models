@@ -2096,6 +2096,10 @@
     "disablePlayground": true,
     "type": { "primary": "text" }
   },
+  "gpt-transcribe": {
+    "disablePlayground": true,
+    "type": { "primary": "text" }
+  },
   "gpt-5.1": {
     "removeParams": ["temperature", "top_p", "n", "presence_penalty", "frequency_penalty", "logit_bias", "max_tokens"],
     "params": [
@@ -2560,6 +2564,12 @@
     }
   },
   "gpt-realtime-2.1": {
+    "disablePlayground": true,
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "gpt-realtime-2.1-mini": {
     "disablePlayground": true,
     "type": {
       "primary": "chat"
