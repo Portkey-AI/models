@@ -130,28 +130,36 @@ function compareConfigs(oldData, newData, providerName) {
   return changes;
 }
 
-/**
- * Extract specific price changes between two model configs
- */
+// Keep the full path so a batch price and a regular price with the same unit stay distinct.
+function collectPrices(config) {
+  const prices = new Map();
+
+  function visit(node, path) {
+    if (!node || typeof node !== 'object') return;
+
+    for (const [key, value] of Object.entries(node)) {
+      if (key === 'price' && typeof value === 'number') {
+        prices.set(path, value);
+      } else if (value && typeof value === 'object') {
+        const part = key.replaceAll('\\', '\\\\').replaceAll('.', '\\.');
+        visit(value, path ? `${path}.${part}` : part);
+      }
+    }
+  }
+
+  visit(config?.pricing_config, '');
+  return prices;
+}
+
 function getPriceChanges(oldConfig, newConfig) {
   const changes = [];
+  const oldPrices = collectPrices(oldConfig);
+  const newPrices = collectPrices(newConfig);
 
-  const oldPricing = oldConfig?.pricing_config?.pay_as_you_go || {};
-  const newPricing = newConfig?.pricing_config?.pay_as_you_go || {};
-
-  const allKeys = new Set([...Object.keys(oldPricing), ...Object.keys(newPricing)]);
-
-  for (const key of allKeys) {
-    const oldPrice = oldPricing[key]?.price;
-    const newPrice = newPricing[key]?.price;
-
-    if (oldPrice !== newPrice) {
-      changes.push({
-        type: key,
-        old: oldPrice,
-        new: newPrice,
-      });
-    }
+  for (const key of new Set([...oldPrices.keys(), ...newPrices.keys()])) {
+    const oldPrice = oldPrices.get(key);
+    const newPrice = newPrices.get(key);
+    if (oldPrice !== newPrice) changes.push({ type: key, old: oldPrice, new: newPrice });
   }
 
   return changes;
@@ -205,13 +213,13 @@ function generateChangelog(allChanges, newProviders, removedFromIndex) {
 
       if (change.modifiedModels.length > 0) {
         lines.push('**Price changes:**');
-        lines.push('| Model | Type | Old | New |');
+        lines.push('| Model | Type | Old (cents) | New (cents) |');
         lines.push('|-------|------|-----|-----|');
         for (const { model, priceChanges } of change.modifiedModels) {
           if (priceChanges.length > 0) {
             for (const pc of priceChanges) {
-              const oldVal = pc.old !== undefined ? `$${pc.old}` : '-';
-              const newVal = pc.new !== undefined ? `$${pc.new}` : '-';
+              const oldVal = pc.old ?? '-';
+              const newVal = pc.new ?? '-';
               lines.push(`| \`${model}\` | ${pc.type} | ${oldVal} | ${newVal} |`);
             }
           } else {
