@@ -1,0 +1,302 @@
+{
+  "default": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        },
+        "cache_write_input_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0
+        }
+      },
+      "calculate": {
+        "request": {
+          "operation": "sum",
+          "operands": [
+            {
+              "operation": "multiply",
+              "operands": [
+                {
+                  "value": "input_tokens"
+                },
+                {
+                  "value": "rates.request_token"
+                }
+              ]
+            },
+            {
+              "operation": "multiply",
+              "operands": [
+                {
+                  "value": "cache_write_tokens"
+                },
+                {
+                  "value": "rates.cache_write_input_token"
+                }
+              ]
+            },
+            {
+              "operation": "multiply",
+              "operands": [
+                {
+                  "value": "cache_read_tokens"
+                },
+                {
+                  "value": "rates.cache_read_input_token"
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "operation": "multiply",
+          "operands": [
+            {
+              "value": "output_tokens"
+            },
+            {
+              "value": "rates.response_token"
+            }
+          ]
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "deepseek/deepseek-v4.1-flash-free": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0
+        },
+        "response_token": {
+          "price": 0.0
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "moonshotai/kimi-k3.1-pro:free": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0
+        },
+        "response_token": {
+          "price": 0.0
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "mistralai/mistral-large-4-0:free": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0
+        },
+        "response_token": {
+          "price": 0.0
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0
+        },
+        "response_token": {
+          "price": 0.0
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "nvidia/nemotron-3.5-lightning:free": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0
+        },
+        "response_token": {
+          "price": 0.0
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "meta/muse-ember-1.1:free": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0
+        },
+        "response_token": {
+          "price": 0.0
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "anthropic/claude-sonnet-5.5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.001
+        },
+        "cache_write_input_token": {
+          "price": 0.00025
+        },
+        "cache_read_input_token": {
+          "price": 1e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "anthropic/claude-opus-5.5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0004
+        },
+        "response_token": {
+          "price": 0.002
+        },
+        "cache_write_input_token": {
+          "price": 0.0005
+        },
+        "cache_read_input_token": {
+          "price": 2e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "google/gemini-4-carbon": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0004
+        },
+        "response_token": {
+          "price": 0.002
+        },
+        "cache_write_input_token": {
+          "price": 3.75e-05
+        },
+        "cache_read_input_token": {
+          "price": 2e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "z-ai/glm-5.4": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000154
+        },
+        "response_token": {
+          "price": 0.000484
+        },
+        "cache_write_input_token": {
+          "price": 0.000154
+        },
+        "cache_read_input_token": {
+          "price": 2.86e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "x-ai/grok-4.7": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.0006
+        },
+        "cache_write_input_token": {
+          "price": 0.0002
+        },
+        "cache_read_input_token": {
+          "price": 5e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "moonshotai/kimi-k3.1-pro": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 2.783e-05
+        },
+        "response_token": {
+          "price": 0.000891
+        },
+        "cache_write_input_token": {
+          "price": 2.783e-05
+        },
+        "cache_read_input_token": {
+          "price": 4.4e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "deepseek/deepseek-v4-pro-0813": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 6.05e-05
+        },
+        "response_token": {
+          "price": 0.00022
+        },
+        "cache_write_input_token": {
+          "price": 6.05e-05
+        },
+        "cache_read_input_token": {
+          "price": 4.84e-06
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "minimax/minimax-m4": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 8e-05
+        },
+        "response_token": {
+          "price": 0.00031
+        },
+        "cache_write_input_token": {
+          "price": 8e-05
+        },
+        "cache_read_input_token": {
+          "price": 5e-06
+        }
+      },
+      "currency": "USD"
+    }
+  }
+}
