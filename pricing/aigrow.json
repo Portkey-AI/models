@@ -1,0 +1,520 @@
+{
+  "default": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        },
+        "cache_write_input_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0
+        }
+      },
+      "calculate": {
+        "request": {
+          "operation": "sum",
+          "operands": [
+            {
+              "operation": "multiply",
+              "operands": [
+                {
+                  "value": "input_tokens"
+                },
+                {
+                  "value": "rates.request_token"
+                }
+              ]
+            },
+            {
+              "operation": "multiply",
+              "operands": [
+                {
+                  "value": "cache_write_tokens"
+                },
+                {
+                  "value": "rates.cache_write_input_token"
+                }
+              ]
+            },
+            {
+              "operation": "multiply",
+              "operands": [
+                {
+                  "value": "cache_read_tokens"
+                },
+                {
+                  "value": "rates.cache_read_input_token"
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "operation": "multiply",
+          "operands": [
+            {
+              "value": "output_tokens"
+            },
+            {
+              "value": "rates.response_token"
+            }
+          ]
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "claude-fable-5.1": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0004
+        },
+        "response_token": {
+          "price": 0.002
+        },
+        "cache_write_input_token": {
+          "price": 0.0008
+        },
+        "cache_read_input_token": {
+          "price": 2.5e-05
+        }
+      }
+    }
+  },
+  "claude-fable-5.2": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00032
+        },
+        "response_token": {
+          "price": 0.0016
+        },
+        "cache_write_input_token": {
+          "price": 0.00064
+        },
+        "cache_read_input_token": {
+          "price": 2e-05
+        }
+      }
+    }
+  },
+  "claude-haiku-5.5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 4e-06
+        },
+        "response_token": {
+          "price": 2e-05
+        },
+        "cache_write_input_token": {
+          "price": 5e-06
+        },
+        "cache_read_input_token": {
+          "price": 1e-06
+        }
+      }
+    },
+    "custom_pricing": {
+      "context_tier_map": {
+        "0": "lte-100k",
+        "100000": "gt-100k"
+      },
+      "regions": {
+        "default": {
+          "execution_modes": {
+            "standard": {
+              "context_tiers": {
+                "lte-100k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 4e-06
+                      },
+                      "response_token": {
+                        "price": 2e-05
+                      },
+                      "cache_write_input_token": {
+                        "price": 5e-06
+                      },
+                      "cache_read_input_token": {
+                        "price": 1e-06
+                      }
+                    }
+                  }
+                },
+                "gt-100k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 2e-05
+                      },
+                      "response_token": {
+                        "price": 0.0001
+                      },
+                      "cache_write_input_token": {
+                        "price": 2.5e-05
+                      },
+                      "cache_read_input_token": {
+                        "price": 5e-06
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "claude-opus-5.5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00016
+        },
+        "response_token": {
+          "price": 0.0008
+        },
+        "cache_write_input_token": {
+          "price": 0.00032
+        },
+        "cache_read_input_token": {
+          "price": 2e-05
+        }
+      }
+    }
+  },
+  "claude-sonnet-5.5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 8e-05
+        },
+        "response_token": {
+          "price": 0.0004
+        },
+        "cache_write_input_token": {
+          "price": 0.00016
+        },
+        "cache_read_input_token": {
+          "price": 7.5e-06
+        }
+      }
+    }
+  },
+  "gemini-4-argon": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.001
+        },
+        "cache_write_input_token": {
+          "price": 0.00025
+        },
+        "cache_read_input_token": {
+          "price": 1e-05
+        }
+      }
+    }
+  },
+  "gemini-4-carbon": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.001
+        },
+        "cache_write_input_token": {
+          "price": 0.00025
+        },
+        "cache_read_input_token": {
+          "price": 1e-05
+        }
+      }
+    }
+  },
+  "gemini-4-hydrogen": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 7.5e-05
+        },
+        "response_token": {
+          "price": 0.000375
+        },
+        "cache_write_input_token": {
+          "price": 9.375e-05
+        },
+        "cache_read_input_token": {
+          "price": 3.75e-06
+        }
+      }
+    }
+  },
+  "gemini-4-neon": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00015
+        },
+        "response_token": {
+          "price": 0.00075
+        },
+        "cache_write_input_token": {
+          "price": 0.0001875
+        },
+        "cache_read_input_token": {
+          "price": 7.5e-06
+        }
+      }
+    }
+  },
+  "gemini-helium": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 7.5e-05
+        },
+        "response_token": {
+          "price": 0.000375
+        },
+        "cache_write_input_token": {
+          "price": 9.375e-05
+        },
+        "cache_read_input_token": {
+          "price": 3.75e-06
+        }
+      }
+    }
+  },
+  "gpt-6-astra": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00025
+        },
+        "response_token": {
+          "price": 0.00125
+        },
+        "cache_write_input_token": {
+          "price": 0.0003125
+        },
+        "cache_read_input_token": {
+          "price": 2.5e-05
+        }
+      }
+    }
+  },
+  "gpt-6-luna": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 2.5e-06
+        },
+        "response_token": {
+          "price": 1.25e-05
+        },
+        "cache_write_input_token": {
+          "price": 3.125e-06
+        },
+        "cache_read_input_token": {
+          "price": 1e-06
+        }
+      }
+    }
+  },
+  "gpt-6.1-sol": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 5e-05
+        },
+        "response_token": {
+          "price": 0.00025
+        },
+        "cache_write_input_token": {
+          "price": 6.25e-05
+        },
+        "cache_read_input_token": {
+          "price": 1e-05
+        }
+      }
+    }
+  },
+  "gpt-6.1-terra": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 2.5e-05
+        },
+        "response_token": {
+          "price": 0.000125
+        },
+        "cache_write_input_token": {
+          "price": 3.125e-05
+        },
+        "cache_read_input_token": {
+          "price": 5e-06
+        }
+      }
+    }
+  },
+  "gpt-6.2-astra": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.001
+        },
+        "cache_write_input_token": {
+          "price": 0.0002
+        },
+        "cache_read_input_token": {
+          "price": 4e-05
+        }
+      }
+    }
+  },
+  "gpt-6.2-sol": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 5e-05
+        },
+        "response_token": {
+          "price": 0.00025
+        },
+        "cache_write_input_token": {
+          "price": 5e-05
+        },
+        "cache_read_input_token": {
+          "price": 1e-05
+        }
+      }
+    }
+  },
+  "gpt-6.3-astra": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.001
+        },
+        "cache_write_input_token": {
+          "price": 0.00025
+        },
+        "cache_read_input_token": {
+          "price": 4e-05
+        }
+      }
+    }
+  },
+  "grok-4.7": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 5e-05
+        },
+        "response_token": {
+          "price": 0.00015
+        },
+        "cache_write_input_token": {
+          "price": 6.25e-05
+        },
+        "cache_read_input_token": {
+          "price": 1.25e-05
+        }
+      }
+    }
+  },
+  "kimi-k3.1-pro": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0001
+        },
+        "response_token": {
+          "price": 0.0005
+        },
+        "cache_write_input_token": {
+          "price": 0.0001
+        },
+        "cache_read_input_token": {
+          "price": 1e-05
+        }
+      }
+    }
+  },
+  "minimax-m4": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 4.8e-05
+        },
+        "response_token": {
+          "price": 0.000186
+        },
+        "cache_write_input_token": {
+          "price": 6e-05
+        },
+        "cache_read_input_token": {
+          "price": 3e-06
+        }
+      }
+    }
+  },
+  "qwen3.8-max": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.0006
+        },
+        "cache_write_input_token": {
+          "price": 0.00025
+        },
+        "cache_read_input_token": {
+          "price": 2.5e-05
+        }
+      }
+    }
+  },
+  "qwen4-max": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 9e-05
+        },
+        "response_token": {
+          "price": 0.00027
+        },
+        "cache_write_input_token": {
+          "price": 0.0001125
+        },
+        "cache_read_input_token": {
+          "price": 4.5e-06
+        }
+      }
+    }
+  }
+}
