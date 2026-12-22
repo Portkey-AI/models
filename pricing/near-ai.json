@@ -207,6 +207,21 @@
       }
     }
   },
+  "anthropic/claude-opus-5-6": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0004
+        },
+        "response_token": {
+          "price": 0.002
+        },
+        "cache_read_input_token": {
+          "price": 0.00002
+        }
+      }
+    }
+  },
   "anthropic/claude-sonnet-4-5": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -253,6 +268,21 @@
     }
   },
   "anthropic/claude-sonnet-5-5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.001
+        },
+        "cache_read_input_token": {
+          "price": 0.00001
+        }
+      }
+    }
+  },
+  "anthropic/claude-sonnet-5-6": {
     "pricing_config": {
       "pay_as_you_go": {
         "request_token": {
