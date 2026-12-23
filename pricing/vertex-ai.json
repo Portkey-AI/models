@@ -613,7 +613,7 @@
     "pricing_config": {
       "pay_as_you_go": {
         "request_token": {
-          "price": 0.0000025
+          "price": 0.00001
         },
         "response_token": {
           "price": 0
@@ -621,7 +621,7 @@
       },
       "batch_config": {
         "request_token": {
-          "price": 0.000002
+          "price": 0.000008
         },
         "response_token": {
           "price": 0
@@ -693,7 +693,7 @@
     "pricing_config": {
       "pay_as_you_go": {
         "request_token": {
-          "price": 0.0000025
+          "price": 0.00001
         },
         "response_token": {
           "price": 0
@@ -701,7 +701,7 @@
       },
       "batch_config": {
         "request_token": {
-          "price": 0.000002
+          "price": 0.000008
         },
         "response_token": {
           "price": 0
@@ -20701,7 +20701,130 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.000055
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000055
+                  },
+                  "response_token": {
+                    "price": 0.00033
+                  },
+                  "additional_units": {
+                    "image_token": {
+                      "price": 0.0066
+                    },
+                    "web_search": {
+                      "price": 1.4
+                    },
+                    "search": {
+                      "price": 1.4
+                    },
+                    "maps": {
+                      "price": 1.4
+                    }
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000275
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000275
+                  },
+                  "response_token": {
+                    "price": 0.000165
+                  },
+                  "additional_units": {
+                    "image_token": {
+                      "price": 0.0033
+                    },
+                    "web_search": {
+                      "price": 1.4
+                    },
+                    "search": {
+                      "price": 1.4
+                    },
+                    "maps": {
+                      "price": 1.4
+                    }
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000275
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000275
+                  },
+                  "response_token": {
+                    "price": 0.000165
+                  },
+                  "additional_units": {
+                    "image_token": {
+                      "price": 0.0033
+                    },
+                    "web_search": {
+                      "price": 1.4
+                    },
+                    "search": {
+                      "price": 1.4
+                    },
+                    "maps": {
+                      "price": 1.4
+                    }
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000099
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000099
+                  },
+                  "response_token": {
+                    "price": 0.000594
+                  },
+                  "additional_units": {
+                    "image_token": {
+                      "price": 0.01188
+                    },
+                    "web_search": {
+                      "price": 1.4
+                    },
+                    "search": {
+                      "price": 1.4
+                    },
+                    "maps": {
+                      "price": 1.4
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "global": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
                     "price": 0.00005
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000005
                   },
                   "response_token": {
                     "price": 0.0003
@@ -20729,6 +20852,9 @@
                   "request_token": {
                     "price": 0.000025
                   },
+                  "cache_read_input_token": {
+                    "price": 0.0000025
+                  },
                   "response_token": {
                     "price": 0.00015
                   },
@@ -20755,12 +20881,44 @@
                   "request_token": {
                     "price": 0.000025
                   },
+                  "cache_read_input_token": {
+                    "price": 0.0000025
+                  },
                   "response_token": {
                     "price": 0.00015
                   },
                   "additional_units": {
                     "image_token": {
                       "price": 0.003
+                    },
+                    "web_search": {
+                      "price": 1.4
+                    },
+                    "search": {
+                      "price": 1.4
+                    },
+                    "maps": {
+                      "price": 1.4
+                    }
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00009
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000009
+                  },
+                  "response_token": {
+                    "price": 0.00054
+                  },
+                  "additional_units": {
+                    "image_token": {
+                      "price": 0.0108
                     },
                     "web_search": {
                       "price": 1.4
@@ -20821,7 +20979,130 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.000055
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000055
+                  },
+                  "response_token": {
+                    "price": 0.00033
+                  },
+                  "additional_units": {
+                    "image_token": {
+                      "price": 0.0066
+                    },
+                    "web_search": {
+                      "price": 1.4
+                    },
+                    "search": {
+                      "price": 1.4
+                    },
+                    "maps": {
+                      "price": 1.4
+                    }
+                  }
+                }
+              }
+            },
+            "batch": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000275
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000275
+                  },
+                  "response_token": {
+                    "price": 0.000165
+                  },
+                  "additional_units": {
+                    "image_token": {
+                      "price": 0.0033
+                    },
+                    "web_search": {
+                      "price": 1.4
+                    },
+                    "search": {
+                      "price": 1.4
+                    },
+                    "maps": {
+                      "price": 1.4
+                    }
+                  }
+                }
+              }
+            },
+            "flex": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.0000275
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.00000275
+                  },
+                  "response_token": {
+                    "price": 0.000165
+                  },
+                  "additional_units": {
+                    "image_token": {
+                      "price": 0.0033
+                    },
+                    "web_search": {
+                      "price": 1.4
+                    },
+                    "search": {
+                      "price": 1.4
+                    },
+                    "maps": {
+                      "price": 1.4
+                    }
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.000099
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.0000099
+                  },
+                  "response_token": {
+                    "price": 0.000594
+                  },
+                  "additional_units": {
+                    "image_token": {
+                      "price": 0.01188
+                    },
+                    "web_search": {
+                      "price": 1.4
+                    },
+                    "search": {
+                      "price": 1.4
+                    },
+                    "maps": {
+                      "price": 1.4
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "global": {
+          "execution_modes": {
+            "standard": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
                     "price": 0.00005
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000005
                   },
                   "response_token": {
                     "price": 0.0003
@@ -20849,6 +21130,9 @@
                   "request_token": {
                     "price": 0.000025
                   },
+                  "cache_read_input_token": {
+                    "price": 0.0000025
+                  },
                   "response_token": {
                     "price": 0.00015
                   },
@@ -20875,12 +21159,44 @@
                   "request_token": {
                     "price": 0.000025
                   },
+                  "cache_read_input_token": {
+                    "price": 0.0000025
+                  },
                   "response_token": {
                     "price": 0.00015
                   },
                   "additional_units": {
                     "image_token": {
                       "price": 0.003
+                    },
+                    "web_search": {
+                      "price": 1.4
+                    },
+                    "search": {
+                      "price": 1.4
+                    },
+                    "maps": {
+                      "price": 1.4
+                    }
+                  }
+                }
+              }
+            },
+            "priority": {
+              "pricing_config": {
+                "pay_as_you_go": {
+                  "request_token": {
+                    "price": 0.00009
+                  },
+                  "cache_read_input_token": {
+                    "price": 0.000009
+                  },
+                  "response_token": {
+                    "price": 0.00054
+                  },
+                  "additional_units": {
+                    "image_token": {
+                      "price": 0.0108
                     },
                     "web_search": {
                       "price": 1.4
