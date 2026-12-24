@@ -193,6 +193,24 @@
       }
     }
   },
+  "claude-opus-5.6": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0002
+        },
+        "response_token": {
+          "price": 0.001
+        },
+        "cache_write_input_token": {
+          "price": 0.00025
+        },
+        "cache_read_input_token": {
+          "price": 0.00002
+        }
+      }
+    }
+  },
   "claude-sonnet-5.5": {
     "pricing_config": {
       "pay_as_you_go": {
@@ -207,6 +225,24 @@
         },
         "cache_read_input_token": {
           "price": 7.5e-06
+        }
+      }
+    }
+  },
+  "claude-sonnet-5.6": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0001
+        },
+        "response_token": {
+          "price": 0.0005
+        },
+        "cache_write_input_token": {
+          "price": 0.000125
+        },
+        "cache_read_input_token": {
+          "price": 0.0000075
         }
       }
     }
@@ -297,6 +333,24 @@
         },
         "cache_read_input_token": {
           "price": 3.75e-06
+        }
+      }
+    }
+  },
+  "glm-5.4": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000084
+        },
+        "response_token": {
+          "price": 0.000264
+        },
+        "cache_write_input_token": {
+          "price": 0.000105
+        },
+        "cache_read_input_token": {
+          "price": 0.0000156
         }
       }
     }

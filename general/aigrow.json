@@ -112,6 +112,26 @@
       ]
     }
   },
+  "claude-opus-5.6": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 128000
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": [
+        "tools",
+        "image"
+      ]
+    },
+    "removeParams": [
+      "temperature",
+      "top_p",
+      "top_k"
+    ]
+  },
   "claude-sonnet-5.5": {
     "params": [
       {
@@ -126,6 +146,26 @@
         "image"
       ]
     }
+  },
+  "claude-sonnet-5.6": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 128000
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": [
+        "tools",
+        "image"
+      ]
+    },
+    "removeParams": [
+      "temperature",
+      "top_p",
+      "top_k"
+    ]
   },
   "gemini-4-argon": {
     "params": [
@@ -192,6 +232,21 @@
       {
         "key": "max_tokens",
         "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat",
+      "supported": [
+        "tools",
+        "image"
+      ]
+    }
+  },
+  "glm-5.4": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 131072
       }
     ],
     "type": {
