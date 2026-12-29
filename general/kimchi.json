@@ -1,0 +1,79 @@
+{
+  "name": "kimchi",
+  "description": "Kimchi provides an OpenAI-compatible serverless API for production-ready open-source models.",
+  "default": {
+    "params": [
+      { "key": "max_tokens", "defaultValue": 1024, "minValue": 1, "maxValue": 131072 },
+      { "key": "temperature", "defaultValue": 1, "minValue": 0, "maxValue": 2 },
+      { "key": "stop", "defaultValue": null, "type": "array-of-strings", "skipValues": [null, []] },
+      { "key": "top_p", "defaultValue": 1, "minValue": 0, "maxValue": 1 },
+      { "key": "n", "defaultValue": 1, "minValue": 1, "maxValue": 10 },
+      { "key": "frequency_penalty", "defaultValue": 0, "minValue": -2, "maxValue": 2 },
+      { "key": "presence_penalty", "defaultValue": 0, "minValue": -2, "maxValue": 2 },
+      { "key": "stream", "defaultValue": true, "type": "boolean" },
+      {
+        "key": "tool_choice",
+        "type": "non-view-manage-data",
+        "defaultValue": null,
+        "options": [
+          { "value": "none", "name": "None" },
+          { "value": "auto", "name": "Auto" },
+          { "value": "required", "name": "Required" },
+          {
+            "value": "custom",
+            "name": "Custom",
+            "schema": {
+              "type": "json"
+            }
+          }
+        ],
+        "skipValues": [null, []],
+        "rule": {
+          "default": {
+            "condition": "tools",
+            "then": "auto",
+            "else": null
+          }
+        }
+      }
+    ],
+    "messages": { "options": ["system", "user", "assistant", "developer", "tool"] },
+    "type": { "primary": "chat", "supported": ["tools"] }
+  },
+  "deepseek-v4-flash-0731": {
+    "params": [{ "key": "max_tokens", "maxValue": 512000 }],
+    "type": { "primary": "chat", "supported": ["tools", "reasoning"] }
+  },
+  "deepseek-v4.1-flash-1017": {
+    "params": [{ "key": "max_tokens", "maxValue": 512000 }],
+    "type": { "primary": "chat", "supported": ["tools", "image", "reasoning"] }
+  },
+  "ergo-1.0": {
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }],
+    "type": { "primary": "chat", "supported": ["tools", "reasoning"] }
+  },
+  "gemma-4-31b": {
+    "params": [{ "key": "max_tokens", "maxValue": 262144 }],
+    "type": { "primary": "chat", "supported": ["tools", "image", "reasoning"] }
+  },
+  "glm-5.3": {
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }],
+    "type": { "primary": "chat", "supported": ["tools", "reasoning"] }
+  },
+  "glm-5.3-flash": {
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }],
+    "type": { "primary": "chat", "supported": ["tools", "image", "reasoning"] }
+  },
+  "kimi-k3.1-pro": {
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }],
+    "type": { "primary": "chat", "supported": ["tools", "image", "reasoning"] }
+  },
+  "minimax-m3.1-flash": {
+    "params": [{ "key": "max_tokens", "maxValue": 524288 }],
+    "type": { "primary": "chat", "supported": ["tools", "image", "reasoning"] }
+  },
+  "muse-spark-open-fp4": {
+    "params": [{ "key": "max_tokens", "maxValue": 131072 }],
+    "type": { "primary": "chat", "supported": ["tools", "image", "reasoning"] }
+  }
+}
