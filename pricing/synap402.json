@@ -1,0 +1,48 @@
+{
+  "default": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "gpt-oss-20b": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0000017
+        },
+        "response_token": {
+          "price": 0.0000085
+        },
+        "cache_read_input_token": {
+          "price": 0.0000008
+        }
+      }
+    }
+  },
+  "qwen3-coder-30b": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00000675
+        },
+        "response_token": {
+          "price": 0.000027
+        },
+        "cache_read_input_token": {
+          "price": 0.000003375
+        }
+      }
+    }
+  }
+}
