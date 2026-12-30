@@ -648,18 +648,887 @@
   "wan2.7-image-pro": {
     "type": {
       "primary": "image",
-      "supported": [
-        "image_generation"
-      ]
+      "supported": ["image_generation"]
     },
     "disablePlayground": true
   },
   "qwen-image-3.0-pro": {
     "type": {
       "primary": "image",
-      "supported": [
-        "image_generation"
-      ]
+      "supported": ["image_generation"]
+    },
+    "disablePlayground": true
+  },
+  "qwen4-max": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.8-max": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.8-max-0902": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.7-max": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.7-max-2026-05-20": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.7-max-2026-06-08": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.7-max-preview": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.7-max-2026-05-17": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.7-plus": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.7-plus-2026-05-26": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.6-plus": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.6-plus-2026-04-02": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.5-plus-2026-04-20": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.8-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.7-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.7-flash-2026-07-15": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.6-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.6-flash-2026-04-16": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen4-35b-a3b": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.8-2.4t-a95b": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.8-27b": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.6-27b": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.6-35b-a3b": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.5-122b-a10b": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.5-27b": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.5-35b-a3b": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.5-397b-a17b": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.8-omni-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.5-omni-flash-2026-03-15": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.5-omni-plus-2026-03-15": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.5-omni-flash-realtime-2026-03-15": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.5-omni-plus-realtime-2026-03-15": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.8-omni-flash-realtime": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen-audio-3.0-realtime-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen-audio-3.1-realtime-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen-audio-3.0-realtime-plus": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen-audio-3.1-realtime-plus": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3-livetranslate-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3-livetranslate-flash-2025-12-01": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.5-livetranslate-flash-realtime": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.5-livetranslate-flash-realtime-2026-05-19": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.8-livetranslate-flash-realtime": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen-audio-3.1-understanding": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen-audio-3.1-asr-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen-audio-3.1-asr-flash-message": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "deepseek-v4-pro": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "deepseek-v4-pro-0813": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "deepseek-v4.1-flash": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "deepseek-v4.1-flash-1017": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "deepseek-v4-flash-0731": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 65536
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "glm-5.1": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "glm-5.2": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "glm-5.3": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "glm-5.2-fast-preview": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "glm-5.3-prime": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "ZHIPU/GLM-5.2": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "ZHIPU/GLM-5.3": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 16384
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "kimi-k2.7-code": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 8192
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "kimi-k3": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 8192
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "kimi-k3.1-pro": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 8192
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "mindlab/macaron-v1-tall": {
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "mindlab/macaron-v1.1-venti": {
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "mindlab/macaron-v1.1-coding-venti": {
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "mindlab/macaron-v1.1-venti-pro": {
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "decision-model": {
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "text-embedding-v3": {
+    "type": {
+      "primary": "embedding"
+    },
+    "disablePlayground": true
+  },
+  "text-embedding-v4": {
+    "type": {
+      "primary": "embedding"
+    },
+    "disablePlayground": true
+  },
+  "qwen3.7-text-embedding": {
+    "type": {
+      "primary": "embedding"
+    },
+    "disablePlayground": true
+  },
+  "tongyi-embedding-vision-plus": {
+    "type": {
+      "primary": "embedding"
+    },
+    "disablePlayground": true
+  },
+  "tongyi-embedding-vision-flash": {
+    "type": {
+      "primary": "embedding"
+    },
+    "disablePlayground": true
+  },
+  "qwen-image-2.0": {
+    "type": {
+      "primary": "image",
+      "supported": ["image_generation"]
+    },
+    "disablePlayground": true
+  },
+  "qwen-image-2.0-2026-03-03": {
+    "type": {
+      "primary": "image",
+      "supported": ["image_generation"]
+    },
+    "disablePlayground": true
+  },
+  "qwen-image-2.0-pro": {
+    "type": {
+      "primary": "image",
+      "supported": ["image_generation"]
+    },
+    "disablePlayground": true
+  },
+  "qwen-image-2.0-pro-2026-03-03": {
+    "type": {
+      "primary": "image",
+      "supported": ["image_generation"]
+    },
+    "disablePlayground": true
+  },
+  "qwen-image-2.0-pro-2026-04-22": {
+    "type": {
+      "primary": "image",
+      "supported": ["image_generation"]
+    },
+    "disablePlayground": true
+  },
+  "qwen-image-2.0-pro-2026-06-22": {
+    "type": {
+      "primary": "image",
+      "supported": ["image_generation"]
+    },
+    "disablePlayground": true
+  },
+  "qwen-image-2.1-pro": {
+    "type": {
+      "primary": "image",
+      "supported": ["image_generation"]
+    },
+    "disablePlayground": true
+  },
+  "qwen-image-2.1-turbo": {
+    "type": {
+      "primary": "image",
+      "supported": ["image_generation"]
+    },
+    "disablePlayground": true
+  },
+  "wan2.7-image": {
+    "type": {
+      "primary": "image",
+      "supported": ["image_generation"]
+    },
+    "disablePlayground": true
+  },
+  "qwen-image-3.0": {
+    "type": {
+      "primary": "image",
+      "supported": ["image_generation"]
+    },
+    "disablePlayground": true
+  },
+  "kimi-k2.6": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 8192
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen-deep-research": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 8192
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen-doc-turbo": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 32768
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen-plus-2024-12-20": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 32768
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen-plus-2025-01-12": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 32768
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen-vl-ocr-2024-10-28": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3.5-ocr": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 4096
+      }
+    ],
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "tongyi-intent-detect-v3": {
+    "type": {
+      "primary": "chat"
+    }
+  },
+  "qwen3-vl-embedding": {
+    "type": {
+      "primary": "embedding"
     },
     "disablePlayground": true
   }
