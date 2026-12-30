@@ -12,7 +12,6 @@
     "messages": { "options": ["system", "user", "assistant"] },
     "type": { "primary": "chat", "supported": [] }
   },
-
   "llama-4-scout-17b-16e-instruct": {
     "params": [{ "key": "max_tokens", "maxValue": 32768 }],
     "type": { "primary": "chat", "supported": ["tools"] }
@@ -79,6 +78,18 @@
   },
   "gemma-4-31b": {
     "params": [{ "key": "max_tokens", "maxValue": 40960 }],
+    "type": {
+      "primary": "chat",
+      "supported": ["tools", "image"]
+    }
+  },
+  "qwen-3.8-27b": {
+    "params": [
+      {
+        "key": "max_tokens",
+        "maxValue": 40960
+      }
+    ],
     "type": {
       "primary": "chat",
       "supported": ["tools", "image"]
