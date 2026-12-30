@@ -1,0 +1,397 @@
+{
+  "default": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0 },
+        "response_token": { "price": 0 }
+      },
+      "calculate": {
+        "request": {
+          "operation": "multiply",
+          "operands": [{ "value": "input_tokens" }, { "value": "rates.request_token" }]
+        },
+        "response": {
+          "operation": "multiply",
+          "operands": [{ "value": "output_tokens" }, { "value": "rates.response_token" }]
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "deepseek-v4.1-flash-1214": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000015 },
+        "response_token": { "price": 0.00006 },
+        "cache_read_input_token": { "price": 0.0000003 }
+      }
+    }
+  },
+  "kimi-k3.1-pro": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000081 },
+        "response_token": { "price": 0.000401 },
+        "cache_read_input_token": { "price": 0.0000081 }
+      }
+    }
+  },
+  "deepseek-v4.1-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000012 },
+        "response_token": { "price": 0.000051 },
+        "cache_read_input_token": { "price": 0.0000015 }
+      }
+    }
+  },
+  "deepseek-v4-pro-0813": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000075 },
+        "response_token": { "price": 0.000227 },
+        "cache_read_input_token": { "price": 0.0000034 }
+      }
+    }
+  },
+  "deepseek-v4-pro": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000107 },
+        "response_token": { "price": 0.000214 },
+        "cache_read_input_token": { "price": 0.0000099 }
+      }
+    }
+  },
+  "deepseek-v3.2": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000021 },
+        "response_token": { "price": 0.00003 },
+        "cache_read_input_token": { "price": 0.0000081 }
+      }
+    }
+  },
+  "deepseek-v4-flash-0731": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.00001 },
+        "response_token": { "price": 0.000019 },
+        "cache_read_input_token": { "price": 0.0000025 }
+      }
+    }
+  },
+  "deepseek-v4.1-flash-1017": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.00001 },
+        "response_token": { "price": 0.000038 },
+        "cache_read_input_token": { "price": 0.00000028 }
+      }
+    }
+  },
+  "kimi-k3": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000115 },
+        "response_token": { "price": 0.000601 },
+        "cache_read_input_token": { "price": 0.0000115 }
+      }
+    }
+  },
+  "glm-5.4": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000069 },
+        "response_token": { "price": 0.000214 },
+        "cache_read_input_token": { "price": 0.0000129 }
+      }
+    }
+  },
+  "glm-5.3": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000047 },
+        "response_token": { "price": 0.000157 },
+        "cache_read_input_token": { "price": 0.0000094 }
+      }
+    }
+  },
+  "glm-5.3-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000012 },
+        "response_token": { "price": 0.000055 },
+        "cache_read_input_token": { "price": 0.0000045 }
+      }
+    }
+  },
+  "glm-5.2": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000049 },
+        "response_token": { "price": 0.000221 },
+        "cache_read_input_token": { "price": 0.0000092 }
+      }
+    }
+  },
+  "minimax-m3.1-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000015 },
+        "response_token": { "price": 0.000059 },
+        "cache_read_input_token": { "price": 0.0000015 }
+      }
+    }
+  },
+  "muse-ember-1.1": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000007 },
+        "response_token": { "price": 0.000035 },
+        "cache_read_input_token": { "price": 0.00000021 }
+      }
+    }
+  },
+  "ergo-1.0": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.00006 },
+        "response_token": { "price": 0.00018 },
+        "cache_read_input_token": { "price": 0.0000018 }
+      }
+    }
+  },
+  "mistral-5-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000007 },
+        "response_token": { "price": 0.000019 },
+        "cache_read_input_token": { "price": 0.00000084 }
+      }
+    }
+  },
+  "muse-glimmer-1.5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000021 },
+        "response_token": { "price": 0.000081 },
+        "cache_read_input_token": { "price": 0.0000029 }
+      }
+    }
+  },
+  "gpt-oss-120b": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.00001 },
+        "response_token": { "price": 0.00004 },
+        "cache_read_input_token": { "price": 0.0000055 }
+      }
+    }
+  },
+  "gpt-oss-20b": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000003 },
+        "response_token": { "price": 0.000015 },
+        "cache_read_input_token": { "price": 0.0000018 }
+      }
+    }
+  },
+  "qwen3.5-9b": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.00001 },
+        "response_token": { "price": 0.000015 },
+        "cache_read_input_token": { "price": 0.000009 }
+      }
+    }
+  },
+  "qwen3-235b-a22b-2507": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000008 },
+        "response_token": { "price": 0.000048 },
+        "cache_read_input_token": { "price": 0.0000029 }
+      }
+    }
+  },
+  "qwen4-35b-a3b": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000004 },
+        "response_token": { "price": 0.00003 },
+        "cache_read_input_token": { "price": 0.0000002 }
+      }
+    }
+  },
+  "qwen3.8-27b": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000012 },
+        "response_token": { "price": 0.000112 },
+        "cache_read_input_token": { "price": 0.0000029 }
+      }
+    }
+  },
+  "gemma-4-31b": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.00001 },
+        "response_token": { "price": 0.00003 },
+        "cache_read_input_token": { "price": 0.0000058 }
+      }
+    }
+  },
+  "gemma-4-26b-a4b": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000008 },
+        "response_token": { "price": 0.00003 },
+        "cache_read_input_token": { "price": 0.0000043 }
+      }
+    }
+  },
+  "deepseek-v4.1-flash-1214-uncensored": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000012 },
+        "response_token": { "price": 0.000051 },
+        "cache_read_input_token": { "price": 0.0000009 }
+      }
+    }
+  },
+  "glm-5.3-flash-uncensored": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000012 },
+        "response_token": { "price": 0.00004 },
+        "cache_read_input_token": { "price": 0.0000024 }
+      }
+    }
+  },
+  "glm-5.3-uncensored": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000082 },
+        "response_token": { "price": 0.00021 },
+        "cache_read_input_token": { "price": 0.000045 }
+      }
+    }
+  },
+  "glm-5.4-uncensored": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000108 },
+        "response_token": { "price": 0.000358 },
+        "cache_read_input_token": { "price": 0.0000342 }
+      }
+    }
+  },
+  "abliterated-large-flash-v2": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000075 },
+        "response_token": { "price": 0.00015 },
+        "cache_read_input_token": { "price": 0.0000075 }
+      }
+    }
+  },
+  "abliterated-large-v2": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000185 },
+        "response_token": { "price": 0.00031 },
+        "cache_read_input_token": { "price": 0.0000185 }
+      }
+    }
+  },
+  "abliterated-large-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000075 },
+        "response_token": { "price": 0.00015 },
+        "cache_read_input_token": { "price": 0.0000075 }
+      }
+    }
+  },
+  "deepseek-v4.1-flash-1017-uncensored": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.00002 },
+        "response_token": { "price": 0.000082 },
+        "cache_read_input_token": { "price": 0.0000005 }
+      }
+    }
+  },
+  "qwen3.6-plus-uncensored": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000039 },
+        "response_token": { "price": 0.00023 },
+        "cache_read_input_token": { "price": 0.0000039 }
+      }
+    }
+  },
+  "qwen4-35b-a3b-uncensored": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000006 },
+        "response_token": { "price": 0.000022 },
+        "cache_read_input_token": { "price": 0.00000075 }
+      }
+    }
+  },
+  "gemma-4-26b-a4b-uncensored": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000012 },
+        "response_token": { "price": 0.000055 },
+        "cache_read_input_token": { "price": 0.0000018 }
+      }
+    }
+  },
+  "glm-4.7-flash-heretic": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000005 },
+        "response_token": { "price": 0.000025 },
+        "cache_read_input_token": { "price": 0.0000025 }
+      }
+    }
+  },
+  "venice-uncensored-1.2": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000013 },
+        "response_token": { "price": 0.000056 }
+      }
+    }
+  },
+  "venice-uncensored-role-play": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000031 },
+        "response_token": { "price": 0.000124 }
+      }
+    }
+  },
+  "kimi-k3.1-pro-abliterated": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000149 },
+        "response_token": { "price": 0.000744 },
+        "cache_read_input_token": { "price": 0.0000149 }
+      }
+    }
+  },
+  "arlen-1": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000275 },
+        "response_token": { "price": 0.000915 },
+        "cache_read_input_token": { "price": 0.0000275 }
+      }
+    }
+  }
+}
