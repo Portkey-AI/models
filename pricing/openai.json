@@ -1547,6 +1547,17 @@
             "price": 0.25
           }
         }
+      },
+      "batch_config": {
+        "request_token": {
+          "price": 0.0002225
+        },
+        "response_token": {
+          "price": 0.00125
+        },
+        "cache_read_input_token": {
+          "price": 0.00009
+        }
       }
     }
   },
@@ -3374,6 +3385,9 @@
         "request_token": {
           "price": 0.015
         },
+        "cache_read_input_token": {
+          "price": 0.015
+        },
         "response_token": {
           "price": 0.06
         },
@@ -3385,6 +3399,9 @@
       },
       "batch_config": {
         "request_token": {
+          "price": 0.0075
+        },
+        "cache_read_input_token": {
           "price": 0.0075
         },
         "response_token": {
@@ -3400,6 +3417,9 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.015
+                  },
+                  "cache_read_input_token": {
                     "price": 0.015
                   },
                   "response_token": {
@@ -3420,6 +3440,9 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.0075
+                  },
+                  "cache_read_input_token": {
                     "price": 0.0075
                   },
                   "response_token": {
@@ -3447,6 +3470,9 @@
         "request_token": {
           "price": 0.015
         },
+        "cache_read_input_token": {
+          "price": 0.015
+        },
         "response_token": {
           "price": 0.06
         },
@@ -3467,6 +3493,9 @@
                   "request_token": {
                     "price": 0.015
                   },
+                  "cache_read_input_token": {
+                    "price": 0.015
+                  },
                   "response_token": {
                     "price": 0.06
                   },
@@ -3485,6 +3514,9 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.0075
+                  },
+                  "cache_read_input_token": {
                     "price": 0.0075
                   },
                   "response_token": {
@@ -4540,6 +4572,9 @@
         "request_token": {
           "price": 0.002
         },
+        "cache_read_input_token": {
+          "price": 0.002
+        },
         "response_token": {
           "price": 0.008
         },
@@ -4551,6 +4586,9 @@
       },
       "batch_config": {
         "request_token": {
+          "price": 0.001
+        },
+        "cache_read_input_token": {
           "price": 0.001
         },
         "response_token": {
@@ -4566,6 +4604,9 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.002
+                  },
+                  "cache_read_input_token": {
                     "price": 0.002
                   },
                   "response_token": {
@@ -4586,6 +4627,9 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.001
+                  },
+                  "cache_read_input_token": {
                     "price": 0.001
                   },
                   "response_token": {
@@ -4613,6 +4657,9 @@
         "request_token": {
           "price": 0.002
         },
+        "cache_read_input_token": {
+          "price": 0.002
+        },
         "response_token": {
           "price": 0.008
         },
@@ -4633,6 +4680,9 @@
                   "request_token": {
                     "price": 0.002
                   },
+                  "cache_read_input_token": {
+                    "price": 0.002
+                  },
                   "response_token": {
                     "price": 0.008
                   },
@@ -4651,6 +4701,9 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.001
+                  },
+                  "cache_read_input_token": {
                     "price": 0.001
                   },
                   "response_token": {
@@ -5031,6 +5084,17 @@
             "price": 0.25
           }
         }
+      },
+      "batch_config": {
+        "request_token": {
+          "price": 0.0002225
+        },
+        "response_token": {
+          "price": 0.00125
+        },
+        "cache_read_input_token": {
+          "price": 0.00009
+        }
       }
     }
   },
@@ -5083,6 +5147,17 @@
             "price": 0.25
           }
         }
+      },
+      "batch_config": {
+        "request_token": {
+          "price": 0.00015
+        },
+        "response_token": {
+          "price": 0.0006
+        },
+        "cache_read_input_token": {
+          "price": 0.00005
+        }
       }
     }
   },
@@ -5108,6 +5183,17 @@
           "file_search": {
             "price": 0.25
           }
+        }
+      },
+      "batch_config": {
+        "request_token": {
+          "price": 0.00015
+        },
+        "response_token": {
+          "price": 0.0006
+        },
+        "cache_read_input_token": {
+          "price": 0.00005
         }
       }
     }
@@ -5573,7 +5659,7 @@
                   },
                   "additional_units": {
                     "web_search": {
-                      "price": 1
+                      "price": 2.5
                     },
                     "file_search": {
                       "price": 0.25
@@ -5618,7 +5704,7 @@
                   },
                   "additional_units": {
                     "web_search": {
-                      "price": 1
+                      "price": 2.5
                     },
                     "file_search": {
                       "price": 0.25
@@ -5640,6 +5726,11 @@
         },
         "response_token": {
           "price": 0.00006
+        },
+        "additional_units": {
+          "web_search": {
+            "price": 2.5
+          }
         }
       }
     },
@@ -5658,7 +5749,7 @@
                   },
                   "additional_units": {
                     "web_search": {
-                      "price": 1
+                      "price": 2.5
                     },
                     "file_search": {
                       "price": 0.25
@@ -5680,6 +5771,11 @@
         },
         "response_token": {
           "price": 0.00006
+        },
+        "additional_units": {
+          "web_search": {
+            "price": 2.5
+          }
         }
       }
     },
@@ -5698,7 +5794,7 @@
                   },
                   "additional_units": {
                     "web_search": {
-                      "price": 1
+                      "price": 2.5
                     },
                     "file_search": {
                       "price": 0.25
@@ -6776,14 +6872,14 @@
         "request_token": {
           "price": 0.0015
         },
+        "cache_read_input_token": {
+          "price": 0.0015
+        },
         "response_token": {
           "price": 0.012
         },
         "cache_write_input_token": {
           "price": 0
-        },
-        "cache_read_input_token": {
-          "price": 0.0000005
         },
         "additional_units": {
           "web_search": {
@@ -6796,6 +6892,9 @@
       },
       "batch_config": {
         "request_token": {
+          "price": 0.00075
+        },
+        "cache_read_input_token": {
           "price": 0.00075
         },
         "response_token": {
@@ -6811,6 +6910,9 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.0015
+                  },
+                  "cache_read_input_token": {
                     "price": 0.0015
                   },
                   "response_token": {
@@ -6831,6 +6933,9 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.00075
+                  },
+                  "cache_read_input_token": {
                     "price": 0.00075
                   },
                   "response_token": {
@@ -6858,14 +6963,14 @@
         "request_token": {
           "price": 0.0015
         },
+        "cache_read_input_token": {
+          "price": 0.0015
+        },
         "response_token": {
           "price": 0.012
         },
         "cache_write_input_token": {
           "price": 0
-        },
-        "cache_read_input_token": {
-          "price": 0.0000005
         },
         "additional_units": {
           "web_search": {
@@ -6887,6 +6992,9 @@
                   "request_token": {
                     "price": 0.0015
                   },
+                  "cache_read_input_token": {
+                    "price": 0.0015
+                  },
                   "response_token": {
                     "price": 0.012
                   },
@@ -6905,6 +7013,9 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.00075
+                  },
+                  "cache_read_input_token": {
                     "price": 0.00075
                   },
                   "response_token": {
@@ -6972,19 +7083,25 @@
           "price": 0.0016
         },
         "cache_write_input_token": {
-          "price": 0.00005
+          "price": 0
         },
         "cache_read_input_token": {
-          "price": 0.0016
+          "price": 0.00004
         },
         "cache_read_audio_input_token": {
-          "price": 0.0064
+          "price": 0.00004
         },
         "response_audio_token": {
           "price": 0.0064
         },
         "request_audio_token": {
           "price": 0.0032
+        },
+        "request_image_token": {
+          "price": 0.0005
+        },
+        "cache_read_image_input_token": {
+          "price": 0.00005
         }
       }
     }
@@ -6999,19 +7116,25 @@
           "price": 0.0016
         },
         "cache_write_input_token": {
-          "price": 0.00005
+          "price": 0
         },
         "cache_read_input_token": {
-          "price": 0.0016
+          "price": 0.00004
         },
         "cache_read_audio_input_token": {
-          "price": 0.0064
+          "price": 0.00004
         },
         "response_audio_token": {
           "price": 0.0064
         },
         "request_audio_token": {
           "price": 0.0032
+        },
+        "request_image_token": {
+          "price": 0.0005
+        },
+        "cache_read_image_input_token": {
+          "price": 0.00005
         }
       }
     }
@@ -7044,10 +7167,10 @@
           "price": 0.00024
         },
         "response_audio_token": {
-          "price": 0.0002
+          "price": 0.002
         },
         "request_audio_token": {
-          "price": 0.0001
+          "price": 0.001
         }
       }
     }
@@ -8464,6 +8587,9 @@
         "request_token": {
           "price": 0.0021
         },
+        "cache_read_input_token": {
+          "price": 0.0021
+        },
         "response_token": {
           "price": 0.0168
         },
@@ -8483,6 +8609,9 @@
         "request_token": {
           "price": 0.00105
         },
+        "cache_read_input_token": {
+          "price": 0.00105
+        },
         "response_token": {
           "price": 0.0084
         }
@@ -8496,6 +8625,9 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.0021
+                  },
+                  "cache_read_input_token": {
                     "price": 0.0021
                   },
                   "response_token": {
@@ -8516,6 +8648,9 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.00105
+                  },
+                  "cache_read_input_token": {
                     "price": 0.00105
                   },
                   "response_token": {
@@ -8541,6 +8676,9 @@
     "pricing_config": {
       "pay_as_you_go": {
         "request_token": {
+          "price": 0.0021
+        },
+        "cache_read_input_token": {
           "price": 0.0021
         },
         "response_token": {
@@ -8569,6 +8707,9 @@
                   "request_token": {
                     "price": 0.0021
                   },
+                  "cache_read_input_token": {
+                    "price": 0.0021
+                  },
                   "response_token": {
                     "price": 0.0168
                   },
@@ -8587,6 +8728,9 @@
               "pricing_config": {
                 "pay_as_you_go": {
                   "request_token": {
+                    "price": 0.00105
+                  },
+                  "cache_read_input_token": {
                     "price": 0.00105
                   },
                   "response_token": {
@@ -8704,13 +8848,19 @@
           "price": 0.000006
         },
         "cache_read_audio_input_token": {
-          "price": 0.000008
+          "price": 0.00003
         },
         "request_audio_token": {
           "price": 0.001
         },
         "response_audio_token": {
           "price": 0.002
+        },
+        "request_image_token": {
+          "price": 0.00008
+        },
+        "cache_read_image_input_token": {
+          "price": 0.000008
         }
       }
     }
@@ -8725,7 +8875,18 @@
           "price": 0.001
         },
         "request_audio_token": {
-          "price": 0.0006
+          "price": 0.6
+        },
+        "response_audio_token": {
+          "price": 0
+        },
+        "additional_units": {
+          "request_audio_token": {
+            "price": 0.6
+          },
+          "response_audio_token": {
+            "price": 0
+          }
         }
       }
     }
@@ -12162,7 +12323,18 @@
           "price": 0.0005
         },
         "request_audio_token": {
-          "price": 0.0003
+          "price": 0.3
+        },
+        "response_audio_token": {
+          "price": 0
+        },
+        "additional_units": {
+          "request_audio_token": {
+            "price": 0.3
+          },
+          "response_audio_token": {
+            "price": 0
+          }
         }
       }
     }
@@ -12177,7 +12349,44 @@
           "price": 0.0005
         },
         "request_audio_token": {
-          "price": 0.0003
+          "price": 0.3
+        },
+        "response_audio_token": {
+          "price": 0
+        },
+        "additional_units": {
+          "request_audio_token": {
+            "price": 0.3
+          },
+          "response_audio_token": {
+            "price": 0
+          }
+        }
+      }
+    }
+  },
+  "gpt-transcribe": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        },
+        "request_audio_token": {
+          "price": 0.45
+        },
+        "response_audio_token": {
+          "price": 0
+        },
+        "additional_units": {
+          "request_audio_token": {
+            "price": 0.45
+          },
+          "response_audio_token": {
+            "price": 0
+          }
         }
       }
     }
@@ -12529,6 +12738,9 @@
         },
         "request_image_token": {
           "price": 0.0005
+        },
+        "cache_read_image_input_token": {
+          "price": 0.00005
         }
       }
     }
@@ -12595,6 +12807,39 @@
         },
         "cache_read_image_input_token": {
           "price": 0.00005
+        }
+      }
+    }
+  },
+  "gpt-realtime-2.1-mini": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00006
+        },
+        "response_token": {
+          "price": 0.00024
+        },
+        "cache_write_input_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0.000006
+        },
+        "request_audio_token": {
+          "price": 0.001
+        },
+        "response_audio_token": {
+          "price": 0.002
+        },
+        "cache_read_audio_input_token": {
+          "price": 0.00003
+        },
+        "request_image_token": {
+          "price": 0.00008
+        },
+        "cache_read_image_input_token": {
+          "price": 0.000008
         }
       }
     }
@@ -13532,304 +13777,7 @@
         "request_token": {
           "price": 0.003
         },
-        "response_token": {
-          "price": 0.018
-        },
-        "additional_units": {
-          "web_search": {
-            "price": 1
-          },
-          "file_search": {
-            "price": 0.25
-          }
-        }
-      }
-    },
-    "custom_pricing": {
-      "context_tier_map": {
-        "0": "lte-272k",
-        "272000": "gt-272k"
-      },
-      "regions": {
-        "default": {
-          "execution_modes": {
-            "standard": {
-              "context_tiers": {
-                "lte-272k": {
-                  "pricing_config": {
-                    "pay_as_you_go": {
-                      "request_token": {
-                        "price": 0.003
-                      },
-                      "response_token": {
-                        "price": 0.018
-                      },
-                      "additional_units": {
-                        "web_search": {
-                          "price": 1
-                        },
-                        "file_search": {
-                          "price": 0.25
-                        }
-                      }
-                    }
-                  }
-                },
-                "gt-272k": {
-                  "pricing_config": {
-                    "pay_as_you_go": {
-                      "request_token": {
-                        "price": 0.006
-                      },
-                      "response_token": {
-                        "price": 0.027
-                      },
-                      "additional_units": {
-                        "web_search": {
-                          "price": 1
-                        },
-                        "file_search": {
-                          "price": 0.25
-                        }
-                      }
-                    }
-                  }
-                }
-              }
-            },
-            "batch": {
-              "context_tiers": {
-                "lte-272k": {
-                  "pricing_config": {
-                    "pay_as_you_go": {
-                      "request_token": {
-                        "price": 0.0015
-                      },
-                      "response_token": {
-                        "price": 0.009
-                      },
-                      "additional_units": {
-                        "web_search": {
-                          "price": 1
-                        },
-                        "file_search": {
-                          "price": 0.25
-                        }
-                      }
-                    }
-                  }
-                },
-                "gt-272k": {
-                  "pricing_config": {
-                    "pay_as_you_go": {
-                      "request_token": {
-                        "price": 0.003
-                      },
-                      "response_token": {
-                        "price": 0.0135
-                      },
-                      "additional_units": {
-                        "web_search": {
-                          "price": 1
-                        },
-                        "file_search": {
-                          "price": 0.25
-                        }
-                      }
-                    }
-                  }
-                }
-              }
-            },
-            "flex": {
-              "context_tiers": {
-                "lte-272k": {
-                  "pricing_config": {
-                    "pay_as_you_go": {
-                      "request_token": {
-                        "price": 0.0015
-                      },
-                      "response_token": {
-                        "price": 0.009
-                      },
-                      "additional_units": {
-                        "web_search": {
-                          "price": 1
-                        },
-                        "file_search": {
-                          "price": 0.25
-                        }
-                      }
-                    }
-                  }
-                },
-                "gt-272k": {
-                  "pricing_config": {
-                    "pay_as_you_go": {
-                      "request_token": {
-                        "price": 0.003
-                      },
-                      "response_token": {
-                        "price": 0.0135
-                      },
-                      "additional_units": {
-                        "web_search": {
-                          "price": 1
-                        },
-                        "file_search": {
-                          "price": 0.25
-                        }
-                      }
-                    }
-                  }
-                }
-              }
-            }
-          }
-        },
-        "us,eu,au,ca,jp,in,sg,kr,gb,ae": {
-          "execution_modes": {
-            "standard": {
-              "context_tiers": {
-                "lte-272k": {
-                  "pricing_config": {
-                    "pay_as_you_go": {
-                      "request_token": {
-                        "price": 0.0033
-                      },
-                      "response_token": {
-                        "price": 0.0198
-                      },
-                      "additional_units": {
-                        "web_search": {
-                          "price": 1
-                        },
-                        "file_search": {
-                          "price": 0.25
-                        }
-                      }
-                    }
-                  }
-                },
-                "gt-272k": {
-                  "pricing_config": {
-                    "pay_as_you_go": {
-                      "request_token": {
-                        "price": 0.0066
-                      },
-                      "response_token": {
-                        "price": 0.0297
-                      },
-                      "additional_units": {
-                        "web_search": {
-                          "price": 1
-                        },
-                        "file_search": {
-                          "price": 0.25
-                        }
-                      }
-                    }
-                  }
-                }
-              }
-            },
-            "batch": {
-              "context_tiers": {
-                "lte-272k": {
-                  "pricing_config": {
-                    "pay_as_you_go": {
-                      "request_token": {
-                        "price": 0.00165
-                      },
-                      "response_token": {
-                        "price": 0.0099
-                      },
-                      "additional_units": {
-                        "web_search": {
-                          "price": 1
-                        },
-                        "file_search": {
-                          "price": 0.25
-                        }
-                      }
-                    }
-                  }
-                },
-                "gt-272k": {
-                  "pricing_config": {
-                    "pay_as_you_go": {
-                      "request_token": {
-                        "price": 0.0033
-                      },
-                      "response_token": {
-                        "price": 0.01485
-                      },
-                      "additional_units": {
-                        "web_search": {
-                          "price": 1
-                        },
-                        "file_search": {
-                          "price": 0.25
-                        }
-                      }
-                    }
-                  }
-                }
-              }
-            },
-            "flex": {
-              "context_tiers": {
-                "lte-272k": {
-                  "pricing_config": {
-                    "pay_as_you_go": {
-                      "request_token": {
-                        "price": 0.00165
-                      },
-                      "response_token": {
-                        "price": 0.0099
-                      },
-                      "additional_units": {
-                        "web_search": {
-                          "price": 1
-                        },
-                        "file_search": {
-                          "price": 0.25
-                        }
-                      }
-                    }
-                  }
-                },
-                "gt-272k": {
-                  "pricing_config": {
-                    "pay_as_you_go": {
-                      "request_token": {
-                        "price": 0.0033
-                      },
-                      "response_token": {
-                        "price": 0.01485
-                      },
-                      "additional_units": {
-                        "web_search": {
-                          "price": 1
-                        },
-                        "file_search": {
-                          "price": 0.25
-                        }
-                      }
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    }
-  },
-  "gpt-5.4-pro-2026-03-05": {
-    "pricing_config": {
-      "pay_as_you_go": {
-        "request_token": {
+        "cache_read_input_token": {
           "price": 0.003
         },
         "response_token": {
@@ -13861,6 +13809,9 @@
                       "request_token": {
                         "price": 0.003
                       },
+                      "cache_read_input_token": {
+                        "price": 0.003
+                      },
                       "response_token": {
                         "price": 0.018
                       },
@@ -13879,6 +13830,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.006
+                      },
+                      "cache_read_input_token": {
                         "price": 0.006
                       },
                       "response_token": {
@@ -13905,6 +13859,9 @@
                       "request_token": {
                         "price": 0.0015
                       },
+                      "cache_read_input_token": {
+                        "price": 0.0015
+                      },
                       "response_token": {
                         "price": 0.009
                       },
@@ -13923,6 +13880,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.003
+                      },
+                      "cache_read_input_token": {
                         "price": 0.003
                       },
                       "response_token": {
@@ -13949,6 +13909,9 @@
                       "request_token": {
                         "price": 0.0015
                       },
+                      "cache_read_input_token": {
+                        "price": 0.0015
+                      },
                       "response_token": {
                         "price": 0.009
                       },
@@ -13967,6 +13930,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.003
+                      },
+                      "cache_read_input_token": {
                         "price": 0.003
                       },
                       "response_token": {
@@ -13997,6 +13963,9 @@
                       "request_token": {
                         "price": 0.0033
                       },
+                      "cache_read_input_token": {
+                        "price": 0.0033
+                      },
                       "response_token": {
                         "price": 0.0198
                       },
@@ -14015,6 +13984,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.0066
+                      },
+                      "cache_read_input_token": {
                         "price": 0.0066
                       },
                       "response_token": {
@@ -14041,6 +14013,9 @@
                       "request_token": {
                         "price": 0.00165
                       },
+                      "cache_read_input_token": {
+                        "price": 0.00165
+                      },
                       "response_token": {
                         "price": 0.0099
                       },
@@ -14059,6 +14034,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.0033
+                      },
+                      "cache_read_input_token": {
                         "price": 0.0033
                       },
                       "response_token": {
@@ -14085,6 +14063,9 @@
                       "request_token": {
                         "price": 0.00165
                       },
+                      "cache_read_input_token": {
+                        "price": 0.00165
+                      },
                       "response_token": {
                         "price": 0.0099
                       },
@@ -14103,6 +14084,348 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.0033
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.0033
+                      },
+                      "response_token": {
+                        "price": 0.01485
+                      },
+                      "additional_units": {
+                        "web_search": {
+                          "price": 1
+                        },
+                        "file_search": {
+                          "price": 0.25
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "gpt-5.4-pro-2026-03-05": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.003
+        },
+        "cache_read_input_token": {
+          "price": 0.003
+        },
+        "response_token": {
+          "price": 0.018
+        },
+        "additional_units": {
+          "web_search": {
+            "price": 1
+          },
+          "file_search": {
+            "price": 0.25
+          }
+        }
+      }
+    },
+    "custom_pricing": {
+      "context_tier_map": {
+        "0": "lte-272k",
+        "272000": "gt-272k"
+      },
+      "regions": {
+        "default": {
+          "execution_modes": {
+            "standard": {
+              "context_tiers": {
+                "lte-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.003
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.003
+                      },
+                      "response_token": {
+                        "price": 0.018
+                      },
+                      "additional_units": {
+                        "web_search": {
+                          "price": 1
+                        },
+                        "file_search": {
+                          "price": 0.25
+                        }
+                      }
+                    }
+                  }
+                },
+                "gt-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.006
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.006
+                      },
+                      "response_token": {
+                        "price": 0.027
+                      },
+                      "additional_units": {
+                        "web_search": {
+                          "price": 1
+                        },
+                        "file_search": {
+                          "price": 0.25
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "batch": {
+              "context_tiers": {
+                "lte-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.0015
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.0015
+                      },
+                      "response_token": {
+                        "price": 0.009
+                      },
+                      "additional_units": {
+                        "web_search": {
+                          "price": 1
+                        },
+                        "file_search": {
+                          "price": 0.25
+                        }
+                      }
+                    }
+                  }
+                },
+                "gt-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.003
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.003
+                      },
+                      "response_token": {
+                        "price": 0.0135
+                      },
+                      "additional_units": {
+                        "web_search": {
+                          "price": 1
+                        },
+                        "file_search": {
+                          "price": 0.25
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "flex": {
+              "context_tiers": {
+                "lte-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.0015
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.0015
+                      },
+                      "response_token": {
+                        "price": 0.009
+                      },
+                      "additional_units": {
+                        "web_search": {
+                          "price": 1
+                        },
+                        "file_search": {
+                          "price": 0.25
+                        }
+                      }
+                    }
+                  }
+                },
+                "gt-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.003
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.003
+                      },
+                      "response_token": {
+                        "price": 0.0135
+                      },
+                      "additional_units": {
+                        "web_search": {
+                          "price": 1
+                        },
+                        "file_search": {
+                          "price": 0.25
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "us,eu,au,ca,jp,in,sg,kr,gb,ae": {
+          "execution_modes": {
+            "standard": {
+              "context_tiers": {
+                "lte-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.0033
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.0033
+                      },
+                      "response_token": {
+                        "price": 0.0198
+                      },
+                      "additional_units": {
+                        "web_search": {
+                          "price": 1
+                        },
+                        "file_search": {
+                          "price": 0.25
+                        }
+                      }
+                    }
+                  }
+                },
+                "gt-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.0066
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.0066
+                      },
+                      "response_token": {
+                        "price": 0.0297
+                      },
+                      "additional_units": {
+                        "web_search": {
+                          "price": 1
+                        },
+                        "file_search": {
+                          "price": 0.25
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "batch": {
+              "context_tiers": {
+                "lte-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.00165
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.00165
+                      },
+                      "response_token": {
+                        "price": 0.0099
+                      },
+                      "additional_units": {
+                        "web_search": {
+                          "price": 1
+                        },
+                        "file_search": {
+                          "price": 0.25
+                        }
+                      }
+                    }
+                  }
+                },
+                "gt-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.0033
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.0033
+                      },
+                      "response_token": {
+                        "price": 0.01485
+                      },
+                      "additional_units": {
+                        "web_search": {
+                          "price": 1
+                        },
+                        "file_search": {
+                          "price": 0.25
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "flex": {
+              "context_tiers": {
+                "lte-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.00165
+                      },
+                      "cache_read_input_token": {
+                        "price": 0.00165
+                      },
+                      "response_token": {
+                        "price": 0.0099
+                      },
+                      "additional_units": {
+                        "web_search": {
+                          "price": 1
+                        },
+                        "file_search": {
+                          "price": 0.25
+                        }
+                      }
+                    }
+                  }
+                },
+                "gt-272k": {
+                  "pricing_config": {
+                    "pay_as_you_go": {
+                      "request_token": {
+                        "price": 0.0033
+                      },
+                      "cache_read_input_token": {
                         "price": 0.0033
                       },
                       "response_token": {
@@ -19578,14 +19901,14 @@
         "request_token": {
           "price": 0.003
         },
+        "cache_read_input_token": {
+          "price": 0.003
+        },
         "response_token": {
           "price": 0.018
         },
         "cache_write_input_token": {
           "price": 0
-        },
-        "cache_read_input_token": {
-          "price": 0.0003
         },
         "additional_units": {
           "web_search": {
@@ -19600,11 +19923,11 @@
         "request_token": {
           "price": 0.0015
         },
+        "cache_read_input_token": {
+          "price": 0.0015
+        },
         "response_token": {
           "price": 0.009
-        },
-        "cache_read_input_token": {
-          "price": 0.00015
         }
       }
     },
@@ -19622,6 +19945,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.003
+                      },
+                      "cache_read_input_token": {
                         "price": 0.003
                       },
                       "response_token": {
@@ -19642,6 +19968,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.006
+                      },
+                      "cache_read_input_token": {
                         "price": 0.006
                       },
                       "response_token": {
@@ -19668,6 +19997,9 @@
                       "request_token": {
                         "price": 0.0015
                       },
+                      "cache_read_input_token": {
+                        "price": 0.0015
+                      },
                       "response_token": {
                         "price": 0.009
                       },
@@ -19690,6 +20022,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.0015
+                      },
+                      "cache_read_input_token": {
                         "price": 0.0015
                       },
                       "response_token": {
@@ -19720,6 +20055,9 @@
                       "request_token": {
                         "price": 0.0033
                       },
+                      "cache_read_input_token": {
+                        "price": 0.0033
+                      },
                       "response_token": {
                         "price": 0.0198
                       },
@@ -19738,6 +20076,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.0066
+                      },
+                      "cache_read_input_token": {
                         "price": 0.0066
                       },
                       "response_token": {
@@ -19764,6 +20105,9 @@
                       "request_token": {
                         "price": 0.00165
                       },
+                      "cache_read_input_token": {
+                        "price": 0.00165
+                      },
                       "response_token": {
                         "price": 0.0099
                       },
@@ -19786,6 +20130,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.00165
+                      },
+                      "cache_read_input_token": {
                         "price": 0.00165
                       },
                       "response_token": {
@@ -19815,14 +20162,14 @@
         "request_token": {
           "price": 0.003
         },
+        "cache_read_input_token": {
+          "price": 0.003
+        },
         "response_token": {
           "price": 0.018
         },
         "cache_write_input_token": {
           "price": 0
-        },
-        "cache_read_input_token": {
-          "price": 0.0003
         },
         "additional_units": {
           "web_search": {
@@ -19837,11 +20184,11 @@
         "request_token": {
           "price": 0.0015
         },
+        "cache_read_input_token": {
+          "price": 0.0015
+        },
         "response_token": {
           "price": 0.009
-        },
-        "cache_read_input_token": {
-          "price": 0.00015
         }
       }
     },
@@ -19859,6 +20206,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.003
+                      },
+                      "cache_read_input_token": {
                         "price": 0.003
                       },
                       "response_token": {
@@ -19879,6 +20229,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.006
+                      },
+                      "cache_read_input_token": {
                         "price": 0.006
                       },
                       "response_token": {
@@ -19905,6 +20258,9 @@
                       "request_token": {
                         "price": 0.0015
                       },
+                      "cache_read_input_token": {
+                        "price": 0.0015
+                      },
                       "response_token": {
                         "price": 0.009
                       },
@@ -19927,6 +20283,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.0015
+                      },
+                      "cache_read_input_token": {
                         "price": 0.0015
                       },
                       "response_token": {
@@ -19957,6 +20316,9 @@
                       "request_token": {
                         "price": 0.0033
                       },
+                      "cache_read_input_token": {
+                        "price": 0.0033
+                      },
                       "response_token": {
                         "price": 0.0198
                       },
@@ -19975,6 +20337,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.0066
+                      },
+                      "cache_read_input_token": {
                         "price": 0.0066
                       },
                       "response_token": {
@@ -20001,6 +20366,9 @@
                       "request_token": {
                         "price": 0.00165
                       },
+                      "cache_read_input_token": {
+                        "price": 0.00165
+                      },
                       "response_token": {
                         "price": 0.0099
                       },
@@ -20023,6 +20391,9 @@
                   "pricing_config": {
                     "pay_as_you_go": {
                       "request_token": {
+                        "price": 0.00165
+                      },
+                      "cache_read_input_token": {
                         "price": 0.00165
                       },
                       "response_token": {
