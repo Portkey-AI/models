@@ -1,0 +1,494 @@
+{
+  "default": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0
+        },
+        "response_token": {
+          "price": 0
+        },
+        "cache_write_input_token": {
+          "price": 0
+        },
+        "cache_read_input_token": {
+          "price": 0
+        }
+      },
+      "calculate": {
+        "request": {
+          "operation": "sum",
+          "operands": [
+            {
+              "operation": "multiply",
+              "operands": [
+                {
+                  "value": "input_tokens"
+                },
+                {
+                  "value": "rates.request_token"
+                }
+              ]
+            },
+            {
+              "operation": "multiply",
+              "operands": [
+                {
+                  "value": "cache_write_tokens"
+                },
+                {
+                  "value": "rates.cache_write_input_token"
+                }
+              ]
+            },
+            {
+              "operation": "multiply",
+              "operands": [
+                {
+                  "value": "cache_read_tokens"
+                },
+                {
+                  "value": "rates.cache_read_input_token"
+                }
+              ]
+            }
+          ]
+        },
+        "response": {
+          "operation": "multiply",
+          "operands": [
+            {
+              "value": "output_tokens"
+            },
+            {
+              "value": "rates.response_token"
+            }
+          ]
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "claude-sonnet-5-5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00018
+        },
+        "response_token": {
+          "price": 0.0009
+        },
+        "cache_write_input_token": {
+          "price": 0.000225
+        },
+        "cache_read_input_token": {
+          "price": 9e-06
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "claude-opus-5-6": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00036
+        },
+        "response_token": {
+          "price": 0.0018
+        },
+        "cache_write_input_token": {
+          "price": 0.00045
+        },
+        "cache_read_input_token": {
+          "price": 1.8e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "claude-sonnet-5-6": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00018
+        },
+        "response_token": {
+          "price": 0.0009
+        },
+        "cache_write_input_token": {
+          "price": 0.000225
+        },
+        "cache_read_input_token": {
+          "price": 9e-06
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "claude-opus-5-5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00036
+        },
+        "response_token": {
+          "price": 0.0018
+        },
+        "cache_write_input_token": {
+          "price": 0.00045
+        },
+        "cache_read_input_token": {
+          "price": 1.8e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "claude-fable-5-2": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00072
+        },
+        "response_token": {
+          "price": 0.0036
+        },
+        "cache_write_input_token": {
+          "price": 0.0009
+        },
+        "cache_read_input_token": {
+          "price": 1.8e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "claude-haiku-5-5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 9e-06
+        },
+        "response_token": {
+          "price": 4.5e-05
+        },
+        "cache_write_input_token": {
+          "price": 1.125e-05
+        },
+        "cache_read_input_token": {
+          "price": 1e-06
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "codex-gpt-6.3-astra": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.0006
+        },
+        "response_token": {
+          "price": 0.003
+        },
+        "cache_read_input_token": {
+          "price": 3e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "codex-gpt-6.2-sol": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00016
+        },
+        "response_token": {
+          "price": 0.0008
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "gpt-5.4": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000225
+        },
+        "response_token": {
+          "price": 0.00135
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "gpt-5.5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00044
+        },
+        "response_token": {
+          "price": 0.00264
+        },
+        "cache_read_input_token": {
+          "price": 4.4e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "gpt-4o": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.00022
+        },
+        "response_token": {
+          "price": 0.00088
+        },
+        "cache_read_input_token": {
+          "price": 0.00011
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "deepseek-v4-pro": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000105
+        },
+        "response_token": {
+          "price": 0.000315
+        },
+        "cache_read_input_token": {
+          "price": 1e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "deepseek-v4.1-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 2.4e-05
+        },
+        "response_token": {
+          "price": 9.6e-05
+        },
+        "cache_read_input_token": {
+          "price": 2.4e-06
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "deepseek-v3.2": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 2e-05
+        },
+        "response_token": {
+          "price": 2.8e-05
+        },
+        "cache_read_input_token": {
+          "price": 2e-06
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "kimi-k3.1-pro": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000164
+        },
+        "response_token": {
+          "price": 0.00082
+        },
+        "cache_read_input_token": {
+          "price": 1.6e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "kimi-k2.5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 4.9e-05
+        },
+        "response_token": {
+          "price": 0.000246
+        },
+        "cache_read_input_token": {
+          "price": 8e-06
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "glm-5.4": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000123
+        },
+        "response_token": {
+          "price": 0.000387
+        },
+        "cache_read_input_token": {
+          "price": 2.3e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "glm-5": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 8.5e-05
+        },
+        "response_token": {
+          "price": 0.000272
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "glm-5.3-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 1.3e-05
+        },
+        "response_token": {
+          "price": 4.3e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "qwen4-max": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000132
+        },
+        "response_token": {
+          "price": 0.000396
+        },
+        "cache_read_input_token": {
+          "price": 6.6e-06
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "grok-4.7": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000176
+        },
+        "response_token": {
+          "price": 0.000528
+        },
+        "cache_read_input_token": {
+          "price": 4.4e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "gemini-4-neon": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000276
+        },
+        "response_token": {
+          "price": 0.00138
+        },
+        "cache_read_input_token": {
+          "price": 1.38e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "gemini-4-hydrogen": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000138
+        },
+        "response_token": {
+          "price": 0.00069
+        },
+        "cache_read_input_token": {
+          "price": 6.9e-06
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "gemini-helium": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000138
+        },
+        "response_token": {
+          "price": 0.00069
+        },
+        "cache_read_input_token": {
+          "price": 6.9e-06
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "gemini-2.5-pro": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 0.000115
+        },
+        "response_token": {
+          "price": 0.00092
+        },
+        "cache_read_input_token": {
+          "price": 1.2e-05
+        }
+      },
+      "currency": "USD"
+    }
+  },
+  "gemini-3.8-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": {
+          "price": 6.9e-05
+        },
+        "response_token": {
+          "price": 0.000345
+        },
+        "cache_read_input_token": {
+          "price": 7e-06
+        }
+      },
+      "currency": "USD"
+    }
+  }
+}
