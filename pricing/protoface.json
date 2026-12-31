@@ -1,0 +1,47 @@
+{
+  "default": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0 },
+        "response_token": { "price": 0 }
+      },
+      "currency": "USD"
+    }
+  },
+  "deepseek/deepseek-v4.1-flash-1214": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.0000044 },
+        "response_token": { "price": 0.000022 },
+        "cache_read_input_token": { "price": 0.00000012 }
+      }
+    }
+  },
+  "moonshotai/kimi-k3.1-pro": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.0002 },
+        "response_token": { "price": 0.001 },
+        "cache_read_input_token": { "price": 0.00002 }
+      }
+    }
+  },
+  "z-ai/glm-5.3": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.00009 },
+        "response_token": { "price": 0.0004 },
+        "cache_read_input_token": { "price": 0.00002 }
+      }
+    }
+  },
+  "z-ai/glm-5.3-flash": {
+    "pricing_config": {
+      "pay_as_you_go": {
+        "request_token": { "price": 0.000015 },
+        "response_token": { "price": 0.00005 },
+        "cache_read_input_token": { "price": 0.000003 }
+      }
+    }
+  }
+}
