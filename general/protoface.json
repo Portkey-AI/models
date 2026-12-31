@@ -1,0 +1,19 @@
+{
+  "name": "Protoface",
+  "description": "Protoface provides an OpenAI-compatible LLM API.",
+  "default": {
+    "type": { "primary": "chat", "supported": [] }
+  },
+  "deepseek/deepseek-v4.1-flash-1214": {
+    "type": { "primary": "chat", "supported": ["tools", "image"] }
+  },
+  "moonshotai/kimi-k3.1-pro": {
+    "type": { "primary": "chat", "supported": ["tools", "image"] }
+  },
+  "z-ai/glm-5.3": {
+    "type": { "primary": "chat", "supported": ["tools"] }
+  },
+  "z-ai/glm-5.3-flash": {
+    "type": { "primary": "chat", "supported": ["tools", "image"] }
+  }
+}
